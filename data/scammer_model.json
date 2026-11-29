@@ -1,24 +1,24 @@
 {
  "weights": [
-  -0.13602,
-  0.10825,
-  0.89907
+  -0.12985,
+  0.10221,
+  0.9138
  ],
- "n": 13996,
- "days": 57,
- "trainedThrough": "2026-11-27",
- "scoringRate": 0.1563,
+ "n": 14457,
+ "days": 58,
+ "trainedThrough": "2026-11-28",
+ "scoringRate": 0.1558,
  "backtest": {
-  "wins": 83,
-  "losses": 316,
-  "units": -84.14,
-  "roi": -0.2109,
-  "marketRoi": -0.1339
+  "wins": 84,
+  "losses": 322,
+  "units": -89.14,
+  "roi": -0.2196,
+  "marketRoi": -0.1403
  },
  "walkForward": {
-  "bets": 13996,
-  "modelLogLoss": 0.40112,
-  "bookLogLoss": 0.40108
+  "bets": 14457,
+  "modelLogLoss": 0.39974,
+  "bookLogLoss": 0.39968
  },
  "history": [
   {
@@ -533,6 +533,15 @@
     0.8849
    ],
    "bets": 532
+  },
+  {
+   "date": "2026-11-28",
+   "weights": [
+    -0.136,
+    0.1083,
+    0.8991
+   ],
+   "bets": 461
   }
  ]
 }

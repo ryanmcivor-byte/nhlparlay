@@ -17019,5 +17019,379 @@
     "result": "L"
    }
   }
+ },
+ "2026-11-28": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Jake Neighbours",
+      "goals": 0,
+      "home": false,
+      "id": 8476880,
+      "name": "Tom Wilson",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Old team: CGY",
+      "goals": 0,
+      "home": true,
+      "id": 8478446,
+      "name": "Glenn Gawdin",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "NYR"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8480014,
+      "name": "Gabriel Vilardi",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "WPG"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Owns Vasilevskiy: 6 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8473419,
+      "name": "Brad Marchand",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "One away from goal #250",
+      "goals": 0,
+      "home": true,
+      "id": 8478414,
+      "name": "Timo Meier",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "NJD"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8478020,
+      "name": "Michael Amadio",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "OTT"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "SEA",
+      "result": "win",
+      "team": "EDM"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Vasilevskiy: 10 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8479314,
+      "name": "Matthew Tkachuk",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Owns Daccord: 5 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8478402,
+      "name": "Connor McDavid",
+      "opp": "SEA",
+      "result": "win",
+      "team": "EDM"
+     },
+     {
+      "fact": "Owns Bobrovsky: 5 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8471215,
+      "name": "Evgeni Malkin",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 17 games without a goal",
+      "goals": 1,
+      "home": false,
+      "id": 8483515,
+      "name": "Juraj Slafkovsk\u00fd",
+      "opp": "VGK",
+      "result": "win",
+      "team": "MTL"
+     },
+     {
+      "fact": "Due: 8 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8481656,
+      "name": "Aliaksei Protas",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Due: 8 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "SEA",
+      "result": "win",
+      "team": "EDM"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 2nd line \u00b7 PP1",
+      "goals": 1,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "LAK",
+      "result": "win",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Tyler Tucker",
+      "goals": 0,
+      "home": false,
+      "id": 8478911,
+      "name": "Matt Roy",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Birthday twin with Jack Roslovic",
+      "goals": 0,
+      "home": true,
+      "id": 8481527,
+      "name": "Kaedan Korczak",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Revenge game vs ANA",
+      "goals": 0,
+      "home": true,
+      "id": 8475208,
+      "name": "Brian Dumoulin",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "LAK"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "3-game point streak",
+      "goals": 1,
+      "home": true,
+      "id": 8478427,
+      "name": "Sebastian Aho",
+      "opp": "OTT",
+      "result": "win",
+      "team": "CAR"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8474586,
+      "name": "Jordan Eberle",
+      "opp": "EDM",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8478474,
+      "name": "Lawson Crouse",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "UTA"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 5,
+    "P": 1,
+    "W": 1,
+    "legs": [
+     {
+      "american": -105,
+      "fact": "Best short-price value: -105",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "SEA",
+      "result": "win",
+      "team": "EDM",
+      "units": 0.95
+     },
+     {
+      "american": 195,
+      "fact": "Best short-price value: +195",
+      "goals": null,
+      "home": false,
+      "id": 8479542,
+      "name": "Brandon Hagel",
+      "opp": "FLA",
+      "result": "void",
+      "team": "TBL",
+      "units": 0.0,
+      "why": "Didn't dress"
+     },
+     {
+      "american": 295,
+      "fact": "Best mid-price value: +295",
+      "goals": 0,
+      "home": true,
+      "id": 8473419,
+      "name": "Brad Marchand",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 330,
+      "fact": "Best mid-price value: +330",
+      "goals": 0,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 475,
+      "fact": "Best mid-price value: +475",
+      "goals": 0,
+      "home": true,
+      "id": 8483787,
+      "name": "Cole Knuble",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "PHI",
+      "units": -1.0
+     },
+     {
+      "american": 600,
+      "fact": "Best longshot value: +600",
+      "goals": 0,
+      "home": true,
+      "id": 8478446,
+      "name": "Glenn Gawdin",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "NYR",
+      "units": -1.0
+     },
+     {
+      "american": 800,
+      "fact": "Best longshot value: +800",
+      "goals": 0,
+      "home": false,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -4.05
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8482100,
+      "name": "Alexander Nikishin",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "CAR"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
