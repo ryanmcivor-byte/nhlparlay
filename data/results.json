@@ -17679,12 +17679,12 @@
     "legs": [
      {
       "fact": "3 goals in his last 5",
-      "goals": null,
+      "goals": 0,
       "home": true,
       "id": 8478474,
       "name": "Lawson Crouse",
       "opp": "MTL",
-      "result": "pending",
+      "result": "loss",
       "team": "UTA"
      },
      {
@@ -17774,12 +17774,12 @@
      },
      {
       "fact": "Owns Vejmelka: 4 goals",
-      "goals": null,
+      "goals": 0,
       "home": false,
       "id": 8481540,
       "name": "Cole Caufield",
       "opp": "UTA",
-      "result": "pending",
+      "result": "loss",
       "team": "MTL"
      },
      {
@@ -17844,12 +17844,12 @@
      },
      {
       "fact": "Statistical favourite \u00b7 In tonight's lineup",
-      "goals": null,
+      "goals": 0,
       "home": true,
       "id": 8482699,
       "name": "Dylan Guenther",
       "opp": "MTL",
-      "result": "pending",
+      "result": "loss",
       "team": "UTA"
      }
     ],
@@ -17859,12 +17859,12 @@
     "legs": [
      {
       "fact": "Birthday twin with Oliver Kapanen",
-      "goals": null,
+      "goals": 0,
       "home": true,
       "id": 8477070,
       "name": "Liam O'Brien",
       "opp": "MTL",
-      "result": "pending",
+      "result": "loss",
       "team": "UTA"
      },
      {
@@ -17926,7 +17926,7 @@
     "result": "W"
    },
    "scammer": {
-    "L": 3,
+    "L": 5,
     "P": 0,
     "W": 2,
     "legs": [
@@ -17945,14 +17945,14 @@
      {
       "american": 140,
       "fact": "Best short-price value: +140",
-      "goals": null,
+      "goals": 0,
       "home": false,
       "id": 8481540,
       "name": "Cole Caufield",
       "opp": "UTA",
-      "result": "pending",
+      "result": "loss",
       "team": "MTL",
-      "units": 0.0
+      "units": -1.0
      },
      {
       "american": 205,
@@ -17993,14 +17993,14 @@
      {
       "american": 550,
       "fact": "Best longshot value: +550",
-      "goals": null,
+      "goals": 0,
       "home": true,
       "id": 8485594,
       "name": "Yegor Borikov",
       "opp": "MTL",
-      "result": "pending",
+      "result": "loss",
       "team": "UTA",
-      "units": 0.0
+      "units": -1.0
      },
      {
       "american": 750,
@@ -18015,8 +18015,8 @@
       "units": 7.5
      }
     ],
-    "result": "pending",
-    "units": 6.55
+    "result": "singles",
+    "units": 4.55
    },
    "theo": {
     "legs": [
