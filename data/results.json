@@ -17393,5 +17393,283 @@
     "result": "L"
    }
   }
+ },
+ "2026-11-29": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "6 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8484390,
+      "name": "Roman Kantserov",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "CHI"
+     },
+     {
+      "fact": "Love life in the news",
+      "goals": 0,
+      "home": true,
+      "id": 8479661,
+      "name": "Tanner Jeannot",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BOS"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "It's his birthday",
+      "goals": 0,
+      "home": false,
+      "id": 8474716,
+      "name": "Jared Spurgeon",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Possible NHL debut",
+      "goals": 0,
+      "home": false,
+      "id": 8481163,
+      "name": "Chase Wouters",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Meril\u00e4inen: 3 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8479987,
+      "name": "Morgan Geekie",
+      "opp": "VAN",
+      "result": "win",
+      "team": "BOS"
+     },
+     {
+      "fact": "Owns Knight: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8481477,
+      "name": "Nico Sturm",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8478444,
+      "name": "Brock Boeser",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Old team: CHI",
+      "goals": 0,
+      "home": false,
+      "id": 8477451,
+      "name": "Ryan Hartman",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Birthday twin with Charlie McAvoy",
+      "goals": 0,
+      "home": false,
+      "id": 8476467,
+      "name": "Jamie Oleksiak",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8476399,
+      "name": "Blake Coleman",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8478498,
+      "name": "Jake DeBrusk",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 7,
+    "P": 0,
+    "W": 0,
+    "legs": [
+     {
+      "american": 105,
+      "fact": "Best short-price value: +105",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN",
+      "units": -1.0
+     },
+     {
+      "american": 200,
+      "fact": "Best short-price value: +200",
+      "goals": 0,
+      "home": true,
+      "id": 8484390,
+      "name": "Roman Kantserov",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "CHI",
+      "units": -1.0
+     },
+     {
+      "american": 240,
+      "fact": "Best mid-price value: +240",
+      "goals": 0,
+      "home": false,
+      "id": 8478444,
+      "name": "Brock Boeser",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "VAN",
+      "units": -1.0
+     },
+     {
+      "american": 285,
+      "fact": "Best mid-price value: +285",
+      "goals": 0,
+      "home": false,
+      "id": 8476399,
+      "name": "Blake Coleman",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN",
+      "units": -1.0
+     },
+     {
+      "american": 380,
+      "fact": "Best mid-price value: +380",
+      "goals": 0,
+      "home": true,
+      "id": 8477987,
+      "name": "Ryan Donato",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "CHI",
+      "units": -1.0
+     },
+     {
+      "american": 950,
+      "fact": "Best longshot value: +950",
+      "goals": 0,
+      "home": false,
+      "id": 8481163,
+      "name": "Chase Wouters",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "VAN",
+      "units": -1.0
+     },
+     {
+      "american": 1100,
+      "fact": "Best longshot value: +1100",
+      "goals": 0,
+      "home": true,
+      "id": 8485554,
+      "name": "Dillon Boucher",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "CHI",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -7.0
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": false,
+      "id": 8481557,
+      "name": "Matt Boldy",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
