@@ -18408,5 +18408,370 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-02": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Owns Vasilevskiy: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8481618,
+      "name": "Alex Newhook",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "MTL"
+     },
+     {
+      "fact": "Birthday twin with Neal Pionk",
+      "goals": null,
+      "home": true,
+      "id": 8477070,
+      "name": "Liam O'Brien",
+      "opp": "WPG",
+      "result": "void",
+      "team": "UTA",
+      "why": "Didn't dress"
+     },
+     {
+      "fact": "Still chasing goal #1",
+      "goals": 0,
+      "home": false,
+      "id": 8483833,
+      "name": "Atley Calvert",
+      "opp": "STL",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "It's his birthday",
+      "goals": 1,
+      "home": false,
+      "id": 8480289,
+      "name": "Morgan Barron",
+      "opp": "UTA",
+      "result": "win",
+      "team": "WPG"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8482077,
+      "name": "Dylan Holloway",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "STL"
+     },
+     {
+      "fact": "Hometown game",
+      "goals": 1,
+      "home": false,
+      "id": 8482518,
+      "name": "Lucas Mercuri",
+      "opp": "MTL",
+      "result": "win",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "WPG"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Vasilevskiy: 6 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8483515,
+      "name": "Juraj Slafkovsk\u00fd",
+      "opp": "TBL",
+      "result": "win",
+      "team": "MTL"
+     },
+     {
+      "fact": "Owns Vejmelka: 5 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8476460,
+      "name": "Mark Scheifele",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Owns Hofer: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8475810,
+      "name": "Bryan Rust",
+      "opp": "STL",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 10 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "STL",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8477946,
+      "name": "Dylan Larkin",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 2nd line \u00b7 PP1",
+      "goals": 0,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "MTL"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8476483,
+      "name": "Rickard Rakell",
+      "opp": "STL",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Juraj Slafkovsk\u00fd",
+      "goals": 1,
+      "home": false,
+      "id": 8484770,
+      "name": "Sam O'Reilly",
+      "opp": "MTL",
+      "result": "win",
+      "team": "TBL"
+     },
+     {
+      "fact": "Birthday twin with Colton Parayko",
+      "goals": 0,
+      "home": false,
+      "id": 8479398,
+      "name": "Samuel Girard",
+      "opp": "STL",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Birthday twin with Liam O'Brien",
+      "goals": 0,
+      "home": false,
+      "id": 8480145,
+      "name": "Neal Pionk",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "WPG"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8478474,
+      "name": "Lawson Crouse",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "UTA"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8477402,
+      "name": "Pavel Buchnevich",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "STL"
+     },
+     {
+      "fact": "5-game point streak",
+      "goals": 0,
+      "home": false,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 7,
+    "P": 0,
+    "W": 0,
+    "legs": [
+     {
+      "american": 105,
+      "fact": "Best short-price value: +105",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "WPG",
+      "units": -1.0
+     },
+     {
+      "american": 145,
+      "fact": "Best short-price value: +145",
+      "goals": 0,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "MTL",
+      "units": -1.0
+     },
+     {
+      "american": 205,
+      "fact": "Best mid-price value: +205",
+      "goals": 0,
+      "home": true,
+      "id": 8477946,
+      "name": "Dylan Larkin",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "MTL",
+      "units": -1.0
+     },
+     {
+      "american": 205,
+      "fact": "Best mid-price value: +205",
+      "goals": 0,
+      "home": false,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "STL",
+      "result": "loss",
+      "team": "PIT",
+      "units": -1.0
+     },
+     {
+      "american": 235,
+      "fact": "Best mid-price value: +235",
+      "goals": 0,
+      "home": false,
+      "id": 8480014,
+      "name": "Gabriel Vilardi",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "WPG",
+      "units": -1.0
+     },
+     {
+      "american": 550,
+      "fact": "Best longshot value: +550",
+      "goals": 0,
+      "home": true,
+      "id": 8485594,
+      "name": "Yegor Borikov",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "UTA",
+      "units": -1.0
+     },
+     {
+      "american": 650,
+      "fact": "Best longshot value: +650",
+      "goals": 0,
+      "home": true,
+      "id": 8482775,
+      "name": "Oliver Kapanen",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "MTL",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -7.0
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": null,
+      "home": true,
+      "id": 8483424,
+      "name": "Owen Beck",
+      "opp": "TBL",
+      "result": "void",
+      "team": "MTL",
+      "why": "Didn't dress"
+     }
+    ],
+    "result": "P"
+   }
+  }
  }
 }
