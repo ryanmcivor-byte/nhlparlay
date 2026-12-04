@@ -18773,5 +18773,379 @@
     "result": "P"
    }
   }
+ },
+ "2026-12-03": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "OTT drafted him",
+      "goals": 0,
+      "home": false,
+      "id": 8476474,
+      "name": "Stefan Noesen",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "NJD"
+     },
+     {
+      "fact": "Love life in the news",
+      "goals": 0,
+      "home": false,
+      "id": 8480839,
+      "name": "Rasmus Dahlin",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Owns Hart: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8480855,
+      "name": "Jack McBain",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "UTA"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "3-game point streak",
+      "goals": 1,
+      "home": false,
+      "id": 8481559,
+      "name": "Jack Hughes",
+      "opp": "OTT",
+      "result": "win",
+      "team": "NJD"
+     },
+     {
+      "fact": "6 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8477935,
+      "name": "Sam Bennett",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "5 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8476448,
+      "name": "William Karlsson",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "VGK"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": true,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "WSH",
+      "result": "win",
+      "team": "EDM"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Daccord: 7 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8482740,
+      "name": "Wyatt Johnston",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "DAL"
+     },
+     {
+      "fact": "Owns Hart: 5 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8478474,
+      "name": "Lawson Crouse",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "UTA"
+     },
+     {
+      "fact": "Owns Markstrom: 4 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8478178,
+      "name": "Darren Raddysh",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "TOR"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 8 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8482093,
+      "name": "Seth Jarvis",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "CAR"
+     },
+     {
+      "fact": "Due: 7 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": null,
+      "home": true,
+      "id": 8481604,
+      "name": "Pavel Dorofeyev",
+      "opp": "SJS",
+      "result": "void",
+      "team": "NYR",
+      "why": "Didn't dress"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": true,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "WSH",
+      "result": "win",
+      "team": "EDM"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Joseph Veleno",
+      "goals": 0,
+      "home": false,
+      "id": 8480891,
+      "name": "Michael Kesselring",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "SJS"
+     },
+     {
+      "fact": "Old team: COL",
+      "goals": 0,
+      "home": true,
+      "id": 8477456,
+      "name": "J.T. Compher",
+      "opp": "COL",
+      "result": "loss",
+      "team": "DET"
+     },
+     {
+      "fact": "Birthday twin with Vince Dunn",
+      "goals": 1,
+      "home": false,
+      "id": 8478420,
+      "name": "Mikko Rantanen",
+      "opp": "SEA",
+      "result": "win",
+      "team": "DAL"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8478427,
+      "name": "Sebastian Aho",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "CAR"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8480064,
+      "name": "Josh Norris",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8478493,
+      "name": "Joel Eriksson Ek",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 6,
+    "P": 0,
+    "W": 1,
+    "legs": [
+     {
+      "american": -110,
+      "fact": "Best short-price value: -110",
+      "goals": 1,
+      "home": true,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "WSH",
+      "result": "win",
+      "team": "EDM",
+      "units": 0.91
+     },
+     {
+      "american": 110,
+      "fact": "Best short-price value: +110",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "MIN",
+      "units": -1.0
+     },
+     {
+      "american": 230,
+      "fact": "Best mid-price value: +230",
+      "goals": 0,
+      "home": false,
+      "id": 8484390,
+      "name": "Roman Kantserov",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "CHI",
+      "units": -1.0
+     },
+     {
+      "american": 235,
+      "fact": "Best mid-price value: +235",
+      "goals": 0,
+      "home": true,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 380,
+      "fact": "Best mid-price value: +380",
+      "goals": 0,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "EDM",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 600,
+      "fact": "Best longshot value: +600",
+      "goals": 0,
+      "home": false,
+      "id": 8485594,
+      "name": "Yegor Borikov",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "UTA",
+      "units": -1.0
+     },
+     {
+      "american": 750,
+      "fact": "Best longshot value: +750",
+      "goals": 0,
+      "home": false,
+      "id": 8481716,
+      "name": "Dmitri Voronkov",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "CBJ",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -5.09
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": false,
+      "id": 8477498,
+      "name": "Darnell Nurse",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
