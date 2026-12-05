@@ -19147,5 +19147,361 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-04": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Career game #100",
+      "goals": 0,
+      "home": true,
+      "id": 8482408,
+      "name": "Jeff Malott",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Birthday twin with Josh Doan",
+      "goals": 0,
+      "home": true,
+      "id": 8481133,
+      "name": "Cole Reinhardt",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "VAN"
+     },
+     {
+      "fact": "Old team: CHI",
+      "goals": 1,
+      "home": true,
+      "id": 8480459,
+      "name": "Pius Suter",
+      "opp": "CHI",
+      "result": "win",
+      "team": "STL"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Revenge game vs ANA",
+      "goals": 0,
+      "home": false,
+      "id": 8483570,
+      "name": "Ben Meyers",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": null,
+      "home": true,
+      "id": 8477402,
+      "name": "Pavel Buchnevich",
+      "opp": "CHI",
+      "result": "void",
+      "team": "STL",
+      "why": "Didn't dress"
+     },
+     {
+      "fact": "3-game point streak",
+      "goals": 0,
+      "home": false,
+      "id": 8480802,
+      "name": "Ryan McLeod",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "SEA",
+      "result": "win",
+      "team": "ANA"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Dostal: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8482665,
+      "name": "Matty Beniers",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Owns Meril\u00e4inen: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8482097,
+      "name": "Jack Quinn",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Owns Hofer: 2 goals",
+      "goals": null,
+      "home": false,
+      "id": 8483450,
+      "name": "Ryan Greene",
+      "opp": "STL",
+      "result": "void",
+      "team": "CHI",
+      "why": "Didn't dress"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 7 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8475798,
+      "name": "Mikael Granlund",
+      "opp": "SEA",
+      "result": "win",
+      "team": "ANA"
+     }
+    ],
+    "result": "W"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": false,
+      "id": 8484801,
+      "name": "Macklin Celebrini",
+      "opp": "NYI",
+      "result": "win",
+      "team": "SJS"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8484390,
+      "name": "Roman Kantserov",
+      "opp": "STL",
+      "result": "loss",
+      "team": "CHI"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Cole Reinhardt",
+      "goals": 0,
+      "home": false,
+      "id": 8482659,
+      "name": "Josh Doan",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Old team: ANA",
+      "goals": 0,
+      "home": false,
+      "id": 8479372,
+      "name": "Josh Mahura",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Birthday twin with Alexey Toropchenko",
+      "goals": 0,
+      "home": false,
+      "id": 8483506,
+      "name": "Sam Rinzel",
+      "opp": "STL",
+      "result": "loss",
+      "team": "CHI"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "SEA",
+      "result": "win",
+      "team": "ANA"
+     },
+     {
+      "fact": "4-game point streak",
+      "goals": 0,
+      "home": false,
+      "id": 8486103,
+      "name": "Ivar Stenberg",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "SJS"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 2,
+      "home": false,
+      "id": 8484145,
+      "name": "Zach Benson",
+      "opp": "VAN",
+      "result": "win",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 4,
+    "P": 1,
+    "W": 2,
+    "legs": [
+     {
+      "american": -115,
+      "fact": "Best short-price value: -115",
+      "goals": 1,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "SEA",
+      "result": "win",
+      "team": "ANA",
+      "units": 0.87
+     },
+     {
+      "american": 120,
+      "fact": "Best short-price value: +120",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BUF",
+      "units": -1.0
+     },
+     {
+      "american": 230,
+      "fact": "Best mid-price value: +230",
+      "goals": 0,
+      "home": false,
+      "id": 8484390,
+      "name": "Roman Kantserov",
+      "opp": "STL",
+      "result": "loss",
+      "team": "CHI",
+      "units": -1.0
+     },
+     {
+      "american": 330,
+      "fact": "Best mid-price value: +330",
+      "goals": 0,
+      "home": false,
+      "id": 8475722,
+      "name": "Jason Zucker",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BUF",
+      "units": -1.0
+     },
+     {
+      "american": 475,
+      "fact": "Best mid-price value: +475",
+      "goals": null,
+      "home": false,
+      "id": 8478874,
+      "name": "Adam Gaudette",
+      "opp": "NYI",
+      "result": "void",
+      "team": "SJS",
+      "units": 0.0,
+      "why": "Didn't dress"
+     },
+     {
+      "american": 800,
+      "fact": "Best longshot value: +800",
+      "goals": 1,
+      "home": true,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "SEA",
+      "result": "win",
+      "team": "ANA",
+      "units": 8.0
+     },
+     {
+      "american": 1100,
+      "fact": "Best longshot value: +1100",
+      "goals": 0,
+      "home": true,
+      "id": 8481163,
+      "name": "Chase Wouters",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "VAN",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": 4.87
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": false,
+      "id": 8475842,
+      "name": "Sam Carrick",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
