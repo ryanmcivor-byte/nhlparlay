@@ -19503,5 +19503,378 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-05": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Owns Lankinen: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8475794,
+      "name": "Tyler Seguin",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "DAL"
+     },
+     {
+      "fact": "Owns Saros: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8484166,
+      "name": "Adam Fantilli",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Owns Vejmelka: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8475692,
+      "name": "Mats Zuccarello",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "LAK"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Owns Swayman: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8475279,
+      "name": "Ben Chiarot",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "DET"
+     },
+     {
+      "fact": "Birthday twin with Chris Tanev",
+      "goals": 0,
+      "home": true,
+      "id": 8477478,
+      "name": "William Carrier",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "CAR"
+     },
+     {
+      "fact": "Owns Talbot: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8474600,
+      "name": "Roman Josi",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "NSH"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": true,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Swayman: 6 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8482078,
+      "name": "Lucas Raymond",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "DET"
+     },
+     {
+      "fact": "Owns Allen: 6 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8471215,
+      "name": "Evgeni Malkin",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Owns Skinner: 6 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8477964,
+      "name": "Ivan Barbashev",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "VGK"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 11 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "NJD",
+      "result": "win",
+      "team": "PIT"
+     },
+     {
+      "fact": "Due: 8 games without a goal",
+      "goals": 1,
+      "home": false,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "MTL",
+      "result": "win",
+      "team": "FLA"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8482699,
+      "name": "Dylan Guenther",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "UTA"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": true,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with William Nylander",
+      "goals": 0,
+      "home": true,
+      "id": 8476958,
+      "name": "Jaccob Slavin",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "CAR"
+     },
+     {
+      "fact": "FIRST game vs his old team",
+      "goals": 0,
+      "home": false,
+      "id": 8474574,
+      "name": "Tyler Myers",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "DAL"
+     },
+     {
+      "fact": "Birthday twin with Matvei Gridin",
+      "goals": 0,
+      "home": false,
+      "id": 8478911,
+      "name": "Matt Roy",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "WSH"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8478403,
+      "name": "Jack Eichel",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "VGK"
+     },
+     {
+      "fact": "Two goals last game",
+      "goals": 2,
+      "home": true,
+      "id": 8482775,
+      "name": "Oliver Kapanen",
+      "opp": "FLA",
+      "result": "win",
+      "team": "MTL"
+     },
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 1,
+      "home": false,
+      "id": 8475172,
+      "name": "Nazem Kadri",
+      "opp": "NYR",
+      "result": "win",
+      "team": "COL"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 6,
+    "P": 0,
+    "W": 1,
+    "legs": [
+     {
+      "american": 100,
+      "fact": "Best short-price value: +100",
+      "goals": 0,
+      "home": true,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "MIN",
+      "units": -1.0
+     },
+     {
+      "american": 150,
+      "fact": "Best short-price value: +150",
+      "goals": 0,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "MTL",
+      "units": -1.0
+     },
+     {
+      "american": 330,
+      "fact": "Best mid-price value: +330",
+      "goals": 0,
+      "home": false,
+      "id": 8473419,
+      "name": "Brad Marchand",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 370,
+      "fact": "Best mid-price value: +370",
+      "goals": 0,
+      "home": false,
+      "id": 8475166,
+      "name": "John Tavares",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 400,
+      "fact": "Best mid-price value: +400",
+      "goals": 1,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "CGY",
+      "result": "win",
+      "team": "WSH",
+      "units": 4.0
+     },
+     {
+      "american": 600,
+      "fact": "Best longshot value: +600",
+      "goals": 0,
+      "home": false,
+      "id": 8483787,
+      "name": "Cole Knuble",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "PHI",
+      "units": -1.0
+     },
+     {
+      "american": 850,
+      "fact": "Best longshot value: +850",
+      "goals": 0,
+      "home": true,
+      "id": 8478446,
+      "name": "Glenn Gawdin",
+      "opp": "COL",
+      "result": "loss",
+      "team": "NYR",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -2.0
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 1,
+      "home": true,
+      "id": 8478438,
+      "name": "Tommy Novak",
+      "opp": "NJD",
+      "result": "win",
+      "team": "PIT"
+     }
+    ],
+    "result": "W"
+   }
+  }
  }
 }
