@@ -19876,5 +19876,368 @@
     "result": "W"
    }
   }
+ },
+ "2026-12-06": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Old team: WPG",
+      "goals": 1,
+      "home": true,
+      "id": 8482408,
+      "name": "Jeff Malott",
+      "opp": "WPG",
+      "result": "win",
+      "team": "ANA"
+     },
+     {
+      "fact": "Owns Binnington: 4 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8476539,
+      "name": "Jonathan Marchessault",
+      "opp": "STL",
+      "result": "win",
+      "team": "NSH"
+     },
+     {
+      "fact": "3-game point streak",
+      "goals": 0,
+      "home": false,
+      "id": 8475722,
+      "name": "Jason Zucker",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "4-game point streak",
+      "goals": 2,
+      "home": true,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "SJS",
+      "result": "win",
+      "team": "PIT"
+     },
+     {
+      "fact": "One point from #100",
+      "goals": 0,
+      "home": false,
+      "id": 8481606,
+      "name": "Jordan Spence",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "OTT"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8474586,
+      "name": "Jordan Eberle",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "SEA"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "CHI",
+      "result": "win",
+      "team": "EDM"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Binnington: 6 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8476887,
+      "name": "Filip Forsberg",
+      "opp": "STL",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Owns Dostal: 4 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Owns Knight: 3 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "CHI",
+      "result": "win",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8477946,
+      "name": "Dylan Larkin",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "MTL"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8475810,
+      "name": "Bryan Rust",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Josh Mahura",
+      "goals": 0,
+      "home": false,
+      "id": 8480064,
+      "name": "Josh Norris",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Old team: STL",
+      "goals": 0,
+      "home": false,
+      "id": 8475158,
+      "name": "Ryan O'Reilly",
+      "opp": "STL",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "CHI drafted him",
+      "goals": 0,
+      "home": false,
+      "id": 8478854,
+      "name": "Ryan Shea",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "Goals in 5 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8478402,
+      "name": "Connor McDavid",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 1,
+      "home": false,
+      "id": 8474564,
+      "name": "Steven Stamkos",
+      "opp": "STL",
+      "result": "win",
+      "team": "NSH"
+     },
+     {
+      "fact": "Goals in 4 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8484145,
+      "name": "Zach Benson",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 6,
+    "P": 0,
+    "W": 1,
+    "legs": [
+     {
+      "american": -115,
+      "fact": "Best short-price value: -115",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "CHI",
+      "result": "win",
+      "team": "EDM",
+      "units": 0.87
+     },
+     {
+      "american": 145,
+      "fact": "Best short-price value: +145",
+      "goals": 0,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "MTL",
+      "units": -1.0
+     },
+     {
+      "american": 205,
+      "fact": "Best mid-price value: +205",
+      "goals": 0,
+      "home": false,
+      "id": 8480208,
+      "name": "Drake Batherson",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "OTT",
+      "units": -1.0
+     },
+     {
+      "american": 300,
+      "fact": "Best mid-price value: +300",
+      "goals": 0,
+      "home": false,
+      "id": 8480064,
+      "name": "Josh Norris",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "BUF",
+      "units": -1.0
+     },
+     {
+      "american": 330,
+      "fact": "Best mid-price value: +330",
+      "goals": 0,
+      "home": false,
+      "id": 8475722,
+      "name": "Jason Zucker",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "BUF",
+      "units": -1.0
+     },
+     {
+      "american": 600,
+      "fact": "Best longshot value: +600",
+      "goals": 0,
+      "home": true,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     },
+     {
+      "american": 650,
+      "fact": "Best longshot value: +650",
+      "goals": 0,
+      "home": true,
+      "id": 8482775,
+      "name": "Oliver Kapanen",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "MTL",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -5.13
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8481618,
+      "name": "Alex Newhook",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
