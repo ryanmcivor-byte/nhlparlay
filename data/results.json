@@ -20239,5 +20239,343 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-07": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Owns Sorokin: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8470613,
+      "name": "Brent Burns",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "COL"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8483432,
+      "name": "Luca Del Bel Belluz",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Still chasing goal #1",
+      "goals": 0,
+      "home": true,
+      "id": 8485385,
+      "name": "Braeden Cootes",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 1,
+      "home": false,
+      "id": 8477015,
+      "name": "Connor Brown",
+      "opp": "NYR",
+      "result": "win",
+      "team": "NJD"
+     },
+     {
+      "fact": "Two goals last game",
+      "goals": 0,
+      "home": false,
+      "id": 8478440,
+      "name": "Dylan Strome",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Goals in 4 straight",
+      "goals": 1,
+      "home": false,
+      "id": 8475172,
+      "name": "Nazem Kadri",
+      "opp": "NYI",
+      "result": "win",
+      "team": "COL"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": true,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Vasilevskiy: 5 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8482720,
+      "name": "Matthew Knies",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Owns Sorokin: 4 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8480039,
+      "name": "Martin Necas",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "COL"
+     },
+     {
+      "fact": "Owns Thompson: 3 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8478444,
+      "name": "Brock Boeser",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": true,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "TBL"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": false,
+      "id": 8477949,
+      "name": "Alex Tuch",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": false,
+      "id": 8481559,
+      "name": "Jack Hughes",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "NJD"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Revenge game vs VAN",
+      "goals": 0,
+      "home": false,
+      "id": 8479576,
+      "name": "Vincent Desharnais",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Revenge game vs NYI",
+      "goals": 0,
+      "home": false,
+      "id": 8475754,
+      "name": "Brock Nelson",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "COL"
+     },
+     {
+      "fact": "First game with the Rangers",
+      "goals": 0,
+      "home": true,
+      "id": 8475765,
+      "name": "Vladimir Tarasenko",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8482157,
+      "name": "Will Cuylle",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "NYR"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 1,
+      "home": false,
+      "id": 8484873,
+      "name": "Cole Hutson",
+      "opp": "VAN",
+      "result": "win",
+      "team": "WSH"
+     },
+     {
+      "fact": "Just scored on COL",
+      "goals": 1,
+      "home": true,
+      "id": 8482070,
+      "name": "Mitchell Chaffee",
+      "opp": "COL",
+      "result": "win",
+      "team": "NYI"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 5,
+    "P": 0,
+    "W": 2,
+    "legs": [
+     {
+      "american": 125,
+      "fact": "Best short-price value: +125",
+      "goals": 0,
+      "home": true,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "TBL",
+      "units": -1.0
+     },
+     {
+      "american": 190,
+      "fact": "Best short-price value: +190",
+      "goals": 0,
+      "home": false,
+      "id": 8480039,
+      "name": "Martin Necas",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "COL",
+      "units": -1.0
+     },
+     {
+      "american": 215,
+      "fact": "Best mid-price value: +215",
+      "goals": 2,
+      "home": false,
+      "id": 8480002,
+      "name": "Nico Hischier",
+      "opp": "NYR",
+      "result": "win",
+      "team": "NJD",
+      "units": 2.15
+     },
+     {
+      "american": 265,
+      "fact": "Best mid-price value: +265",
+      "goals": 0,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 400,
+      "fact": "Best mid-price value: +400",
+      "goals": 1,
+      "home": false,
+      "id": 8478460,
+      "name": "Zach Werenski",
+      "opp": "TBL",
+      "result": "win",
+      "team": "CBJ",
+      "units": 4.0
+     },
+     {
+      "american": 600,
+      "fact": "Best longshot value: +600",
+      "goals": 0,
+      "home": false,
+      "id": 8481716,
+      "name": "Dmitri Voronkov",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "CBJ",
+      "units": -1.0
+     },
+     {
+      "american": 750,
+      "fact": "Best longshot value: +750",
+      "goals": 0,
+      "home": true,
+      "id": 8482518,
+      "name": "Lucas Mercuri",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "TBL",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": 1.15
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8482666,
+      "name": "Scott Morrow",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }

@@ -1,0 +1,701 @@
+{
+"date": "2026-12-08",
+"rows": [
+{
+"id": 8476448,
+"name": "William Karlsson",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.242,
+"american": 275
+},
+{
+"id": 8480018,
+"name": "Nick Suzuki",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.313,
+"american": 205
+},
+{
+"id": 8484859,
+"name": "Stian Solberg",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.249,
+"american": 850
+},
+{
+"id": 8484762,
+"name": "Beckett Sennecke",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.301,
+"american": 200
+},
+{
+"id": 8479314,
+"name": "Matthew Tkachuk",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.278,
+"american": 220
+},
+{
+"id": 8477493,
+"name": "Aleksander Barkov",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.215,
+"american": 270
+},
+{
+"id": 8481540,
+"name": "Cole Caufield",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.394,
+"american": 150
+},
+{
+"id": 8483515,
+"name": "Juraj Slafkovsk\u00fd",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.232,
+"american": 275
+},
+{
+"id": 8480801,
+"name": "Brady Tkachuk",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.319,
+"american": 170
+},
+{
+"id": 8477933,
+"name": "Sam Reinhart",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.357,
+"american": 190
+},
+{
+"id": 8482113,
+"name": "Anton Lundell",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.234,
+"american": 350
+},
+{
+"id": 8477409,
+"name": "Carter Verhaeghe",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.273,
+"american": 260
+},
+{
+"id": 8481534,
+"name": "Raphael Lavoie",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.145,
+"american": 1000
+},
+{
+"id": 8477946,
+"name": "Dylan Larkin",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.301,
+"american": 210
+},
+{
+"id": 8482964,
+"name": "Arber Xhekaj",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.024,
+"american": 2000
+},
+{
+"id": 8480068,
+"name": "Ryan Poehling",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.171,
+"american": 550
+},
+{
+"id": 8481528,
+"name": "Dylan Cozens",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.247,
+"american": 195
+},
+{
+"id": 8481606,
+"name": "Jordan Spence",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.064,
+"american": 1100
+},
+{
+"id": 8484220,
+"name": "David Reinbacher",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.031,
+"american": 1300
+},
+{
+"id": 8477935,
+"name": "Sam Bennett",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.299,
+"american": 245
+},
+{
+"id": 8473419,
+"name": "Brad Marchand",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.327,
+"american": 310
+},
+{
+"id": 8484803,
+"name": "Trevor Connelly",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.259,
+"american": 310
+},
+{
+"id": 8476881,
+"name": "Tomas Hertl",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.29,
+"american": 210
+},
+{
+"id": 8478483,
+"name": "Mitch Marner",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.235,
+"american": 245
+},
+{
+"id": 8478109,
+"name": "Victor Olofsson",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.23,
+"american": 230
+},
+{
+"id": 8478450,
+"name": "Parker Wotherspoon",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.029,
+"american": 2200
+},
+{
+"id": 8480865,
+"name": "Noah Dobson",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.106,
+"american": 1000
+},
+{
+"id": 8481605,
+"name": "Jackson LaCombe",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.111,
+"american": 850
+},
+{
+"id": 8477444,
+"name": "Andre Burakovsky",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.117,
+"american": 425
+},
+{
+"id": 8480185,
+"name": "Eetu Luostarinen",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.13,
+"american": 600
+},
+{
+"id": 8478055,
+"name": "Gustav Forsling",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.063,
+"american": 1700
+},
+{
+"id": 8477495,
+"name": "Seth Jones",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.123,
+"american": 650
+},
+{
+"id": 8483445,
+"name": "Cutter Gauthier",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.409,
+"american": 135
+},
+{
+"id": 8478020,
+"name": "Michael Amadio",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.193,
+"american": 300
+},
+{
+"id": 8483482,
+"name": "Tristan Luneau",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.141,
+"american": 950
+},
+{
+"id": 8473512,
+"name": "Claude Giroux",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.164,
+"american": 350
+},
+{
+"id": 8480188,
+"name": "Fabian Zetterlund",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.159,
+"american": 425
+},
+{
+"id": 8477964,
+"name": "Ivan Barbashev",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.224,
+"american": 380
+},
+{
+"id": 8483890,
+"name": "Braeden Bowman",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.146,
+"american": 475
+},
+{
+"id": 8478403,
+"name": "Jack Eichel",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.309,
+"american": 160
+},
+{
+"id": 8483553,
+"name": "Marc Gatcomb",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.082,
+"american": 900
+},
+{
+"id": 8479353,
+"name": "Brett Howden",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.215,
+"american": 400
+},
+{
+"id": 8478397,
+"name": "Rasmus Andersson",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.144,
+"american": 850
+},
+{
+"id": 8479639,
+"name": "Dylan Coghlan",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.014,
+"american": 2000
+},
+{
+"id": 8475188,
+"name": "Brayden McNabb",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.059,
+"american": 1900
+},
+{
+"id": 8477447,
+"name": "Shea Theodore",
+"team": "VGK",
+"gameId": 2026020486,
+"pModel": 0.119,
+"american": 450
+},
+{
+"id": 8476981,
+"name": "Josh Anderson",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.204,
+"american": 360
+},
+{
+"id": 8483424,
+"name": "Owen Beck",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.102,
+"american": 950
+},
+{
+"id": 8476479,
+"name": "Phillip Danault",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.091,
+"american": 700
+},
+{
+"id": 8478133,
+"name": "Jake Evans",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.148,
+"american": 550
+},
+{
+"id": 8482775,
+"name": "Oliver Kapanen",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.196,
+"american": 400
+},
+{
+"id": 8481618,
+"name": "Alex Newhook",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.21,
+"american": 320
+},
+{
+"id": 8480074,
+"name": "Alexandre Texier",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.121,
+"american": 500
+},
+{
+"id": 8484403,
+"name": "Florian Xhekaj",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.084,
+"american": 1400
+},
+{
+"id": 8478851,
+"name": "Alexandre Carrier",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.061,
+"american": 1700
+},
+{
+"id": 8483686,
+"name": "Adam Engstrom",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.037,
+"american": 1900
+},
+{
+"id": 8483457,
+"name": "Lane Hutson",
+"team": "MTL",
+"gameId": 2026020486,
+"pModel": 0.121,
+"american": 600
+},
+{
+"id": 8484153,
+"name": "Leo Carlsson",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.279,
+"american": 270
+},
+{
+"id": 8481538,
+"name": "Judd Caulfield",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.185,
+"american": 600
+},
+{
+"id": 8475798,
+"name": "Mikael Granlund",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.255,
+"american": 300
+},
+{
+"id": 8478421,
+"name": "A.J. Greer",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.17,
+"american": 600
+},
+{
+"id": 8473986,
+"name": "Alex Killorn",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.172,
+"american": 475
+},
+{
+"id": 8482408,
+"name": "Jeff Malott",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.099,
+"american": 900
+},
+{
+"id": 8481754,
+"name": "Nikita Nesterenko",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.14,
+"american": 800
+},
+{
+"id": 8478873,
+"name": "Troy Terry",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.225,
+"american": 500
+},
+{
+"id": 8481563,
+"name": "Drew Helleson",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.046,
+"american": 2000
+},
+{
+"id": 8483490,
+"name": "Pavel Mintyukov",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.095,
+"american": 1300
+},
+{
+"id": 8482178,
+"name": "Ian Moore",
+"team": "ANA",
+"gameId": 2026020487,
+"pModel": 0.092,
+"american": 1100
+},
+{
+"id": 8480208,
+"name": "Drake Batherson",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.309,
+"american": 160
+},
+{
+"id": 8476393,
+"name": "Nick Cousins",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.118,
+"american": 650
+},
+{
+"id": 8482092,
+"name": "Ridly Greig",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.151,
+"american": 330
+},
+{
+"id": 8483676,
+"name": "Stephen Halliday",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.156,
+"american": 360
+},
+{
+"id": 8478173,
+"name": "Hayden Hodgson",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.081,
+"american": 1000
+},
+{
+"id": 8481596,
+"name": "Shane Pinto",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.277,
+"american": 195
+},
+{
+"id": 8482116,
+"name": "Tim St\u00fctzle",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.331,
+"american": 145
+},
+{
+"id": 8478469,
+"name": "Thomas Chabot",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.097,
+"american": 600
+},
+{
+"id": 8482095,
+"name": "Tyler Kleven",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.06,
+"american": 1500
+},
+{
+"id": 8484321,
+"name": "Nikolas Matinpalo",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.022,
+"american": 2200
+},
+{
+"id": 8482105,
+"name": "Jake Sanderson",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.141,
+"american": 475
+},
+{
+"id": 8482245,
+"name": "Artem Zub",
+"team": "OTT",
+"gameId": 2026020487,
+"pModel": 0.051,
+"american": 1600
+},
+{
+"id": 8474189,
+"name": "Lars Eller",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.104,
+"american": 800
+},
+{
+"id": 8478147,
+"name": "Bokondji Imama",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.038,
+"american": 1300
+},
+{
+"id": 8483771,
+"name": "Sandis Vilmanis",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.145,
+"american": 750
+},
+{
+"id": 8477932,
+"name": "Aaron Ekblad",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.068,
+"american": 800
+},
+{
+"id": 8475462,
+"name": "Radko Gudas",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.023,
+"american": 3000
+},
+{
+"id": 8475179,
+"name": "Dmitry Kulikov",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.038,
+"american": 2200
+},
+{
+"id": 8478859,
+"name": "Niko Mikkola",
+"team": "FLA",
+"gameId": 2026020488,
+"pModel": 0.067,
+"american": 1500
+}
+]
+}
