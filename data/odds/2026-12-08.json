@@ -7,7 +7,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.242,
-"american": 275
+"american": 275,
+"scored": 1
 },
 {
 "id": 8480018,
@@ -15,7 +16,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.313,
-"american": 205
+"american": 205,
+"scored": 0
 },
 {
 "id": 8484859,
@@ -23,7 +25,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.249,
-"american": 850
+"american": 850,
+"scored": 0
 },
 {
 "id": 8484762,
@@ -31,7 +34,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.301,
-"american": 200
+"american": 200,
+"scored": 0
 },
 {
 "id": 8479314,
@@ -39,7 +43,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.278,
-"american": 220
+"american": 220,
+"scored": 1
 },
 {
 "id": 8477493,
@@ -47,7 +52,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.215,
-"american": 270
+"american": 270,
+"scored": 1
 },
 {
 "id": 8481540,
@@ -55,7 +61,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.394,
-"american": 150
+"american": 150,
+"scored": 0
 },
 {
 "id": 8483515,
@@ -63,7 +70,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.232,
-"american": 275
+"american": 275,
+"scored": 0
 },
 {
 "id": 8480801,
@@ -71,7 +79,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.319,
-"american": 170
+"american": 170,
+"scored": 1
 },
 {
 "id": 8477933,
@@ -79,7 +88,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.357,
-"american": 190
+"american": 190,
+"scored": 0
 },
 {
 "id": 8482113,
@@ -87,7 +97,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.234,
-"american": 350
+"american": 350,
+"scored": 0
 },
 {
 "id": 8477409,
@@ -95,7 +106,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.273,
-"american": 260
+"american": 260,
+"scored": 0
 },
 {
 "id": 8481534,
@@ -103,7 +115,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.145,
-"american": 1000
+"american": 1000,
+"scored": 0
 },
 {
 "id": 8477946,
@@ -111,7 +124,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.301,
-"american": 210
+"american": 210,
+"scored": 1
 },
 {
 "id": 8482964,
@@ -119,7 +133,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.024,
-"american": 2000
+"american": 2000,
+"scored": 0
 },
 {
 "id": 8480068,
@@ -127,7 +142,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.171,
-"american": 550
+"american": 550,
+"scored": 0
 },
 {
 "id": 8481528,
@@ -135,7 +151,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.247,
-"american": 195
+"american": 195,
+"scored": 1
 },
 {
 "id": 8481606,
@@ -143,7 +160,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.064,
-"american": 1100
+"american": 1100,
+"scored": 0
 },
 {
 "id": 8484220,
@@ -151,7 +169,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.031,
-"american": 1300
+"american": 1300,
+"scored": 0
 },
 {
 "id": 8477935,
@@ -159,7 +178,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.299,
-"american": 245
+"american": 245,
+"scored": 0
 },
 {
 "id": 8473419,
@@ -167,7 +187,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.327,
-"american": 310
+"american": 310,
+"scored": 0
 },
 {
 "id": 8484803,
@@ -175,7 +196,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.259,
-"american": 310
+"american": 310,
+"scored": 0
 },
 {
 "id": 8476881,
@@ -183,7 +205,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.29,
-"american": 210
+"american": 210,
+"scored": 0
 },
 {
 "id": 8478483,
@@ -191,7 +214,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.235,
-"american": 245
+"american": 245,
+"scored": 1
 },
 {
 "id": 8478109,
@@ -199,7 +223,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.23,
-"american": 230
+"american": 230,
+"scored": 1
 },
 {
 "id": 8478450,
@@ -207,7 +232,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.029,
-"american": 2200
+"american": 2200,
+"scored": 0
 },
 {
 "id": 8480865,
@@ -215,7 +241,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.106,
-"american": 1000
+"american": 1000,
+"scored": 0
 },
 {
 "id": 8481605,
@@ -223,7 +250,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.111,
-"american": 850
+"american": 850,
+"scored": 0
 },
 {
 "id": 8477444,
@@ -231,7 +259,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.117,
-"american": 425
+"american": 425,
+"scored": 0
 },
 {
 "id": 8480185,
@@ -239,7 +268,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.13,
-"american": 600
+"american": 600,
+"scored": 1
 },
 {
 "id": 8478055,
@@ -247,7 +277,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.063,
-"american": 1700
+"american": 1700,
+"scored": 0
 },
 {
 "id": 8477495,
@@ -255,7 +286,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.123,
-"american": 650
+"american": 650,
+"scored": 0
 },
 {
 "id": 8483445,
@@ -263,7 +295,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.409,
-"american": 135
+"american": 135,
+"scored": 0
 },
 {
 "id": 8478020,
@@ -271,7 +304,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.193,
-"american": 300
+"american": 300,
+"scored": 1
 },
 {
 "id": 8483482,
@@ -279,7 +313,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.141,
-"american": 950
+"american": 950,
+"scored": 0
 },
 {
 "id": 8473512,
@@ -287,7 +322,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.164,
-"american": 350
+"american": 350,
+"scored": 0
 },
 {
 "id": 8480188,
@@ -295,7 +331,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.159,
-"american": 425
+"american": 425,
+"scored": 0
 },
 {
 "id": 8477964,
@@ -303,7 +340,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.224,
-"american": 380
+"american": 380,
+"scored": 1
 },
 {
 "id": 8483890,
@@ -311,7 +349,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.146,
-"american": 475
+"american": 475,
+"scored": null
 },
 {
 "id": 8478403,
@@ -319,7 +358,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.309,
-"american": 160
+"american": 160,
+"scored": 0
 },
 {
 "id": 8483553,
@@ -327,7 +367,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.082,
-"american": 900
+"american": 900,
+"scored": 0
 },
 {
 "id": 8479353,
@@ -335,7 +376,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.215,
-"american": 400
+"american": 400,
+"scored": 0
 },
 {
 "id": 8478397,
@@ -343,7 +385,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.144,
-"american": 850
+"american": 850,
+"scored": 0
 },
 {
 "id": 8479639,
@@ -351,7 +394,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.014,
-"american": 2000
+"american": 2000,
+"scored": null
 },
 {
 "id": 8475188,
@@ -359,7 +403,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.059,
-"american": 1900
+"american": 1900,
+"scored": 0
 },
 {
 "id": 8477447,
@@ -367,7 +412,8 @@
 "team": "VGK",
 "gameId": 2026020486,
 "pModel": 0.119,
-"american": 450
+"american": 450,
+"scored": 0
 },
 {
 "id": 8476981,
@@ -375,7 +421,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.204,
-"american": 360
+"american": 360,
+"scored": 0
 },
 {
 "id": 8483424,
@@ -383,7 +430,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.102,
-"american": 950
+"american": 950,
+"scored": 0
 },
 {
 "id": 8476479,
@@ -391,7 +439,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.091,
-"american": 700
+"american": 700,
+"scored": 0
 },
 {
 "id": 8478133,
@@ -399,7 +448,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.148,
-"american": 550
+"american": 550,
+"scored": 0
 },
 {
 "id": 8482775,
@@ -407,7 +457,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.196,
-"american": 400
+"american": 400,
+"scored": 0
 },
 {
 "id": 8481618,
@@ -415,7 +466,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.21,
-"american": 320
+"american": 320,
+"scored": 0
 },
 {
 "id": 8480074,
@@ -423,7 +475,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.121,
-"american": 500
+"american": 500,
+"scored": 0
 },
 {
 "id": 8484403,
@@ -431,7 +484,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.084,
-"american": 1400
+"american": 1400,
+"scored": 1
 },
 {
 "id": 8478851,
@@ -439,7 +493,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.061,
-"american": 1700
+"american": 1700,
+"scored": 0
 },
 {
 "id": 8483686,
@@ -447,7 +502,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.037,
-"american": 1900
+"american": 1900,
+"scored": null
 },
 {
 "id": 8483457,
@@ -455,7 +511,8 @@
 "team": "MTL",
 "gameId": 2026020486,
 "pModel": 0.121,
-"american": 600
+"american": 600,
+"scored": 1
 },
 {
 "id": 8484153,
@@ -463,7 +520,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.279,
-"american": 270
+"american": 270,
+"scored": 0
 },
 {
 "id": 8481538,
@@ -471,7 +529,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.185,
-"american": 600
+"american": 600,
+"scored": 0
 },
 {
 "id": 8475798,
@@ -479,7 +538,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.255,
-"american": 300
+"american": 300,
+"scored": 0
 },
 {
 "id": 8478421,
@@ -487,7 +547,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.17,
-"american": 600
+"american": 600,
+"scored": 0
 },
 {
 "id": 8473986,
@@ -495,7 +556,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.172,
-"american": 475
+"american": 475,
+"scored": 0
 },
 {
 "id": 8482408,
@@ -503,7 +565,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.099,
-"american": 900
+"american": 900,
+"scored": 1
 },
 {
 "id": 8481754,
@@ -511,7 +574,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.14,
-"american": 800
+"american": 800,
+"scored": 0
 },
 {
 "id": 8478873,
@@ -519,7 +583,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.225,
-"american": 500
+"american": 500,
+"scored": 0
 },
 {
 "id": 8481563,
@@ -527,7 +592,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.046,
-"american": 2000
+"american": 2000,
+"scored": 0
 },
 {
 "id": 8483490,
@@ -535,7 +601,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.095,
-"american": 1300
+"american": 1300,
+"scored": 0
 },
 {
 "id": 8482178,
@@ -543,7 +610,8 @@
 "team": "ANA",
 "gameId": 2026020487,
 "pModel": 0.092,
-"american": 1100
+"american": 1100,
+"scored": 0
 },
 {
 "id": 8480208,
@@ -551,7 +619,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.309,
-"american": 160
+"american": 160,
+"scored": 1
 },
 {
 "id": 8476393,
@@ -559,7 +628,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.118,
-"american": 650
+"american": 650,
+"scored": 0
 },
 {
 "id": 8482092,
@@ -567,7 +637,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.151,
-"american": 330
+"american": 330,
+"scored": 0
 },
 {
 "id": 8483676,
@@ -575,7 +646,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.156,
-"american": 360
+"american": 360,
+"scored": 0
 },
 {
 "id": 8478173,
@@ -583,7 +655,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.081,
-"american": 1000
+"american": 1000,
+"scored": 0
 },
 {
 "id": 8481596,
@@ -591,7 +664,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.277,
-"american": 195
+"american": 195,
+"scored": 1
 },
 {
 "id": 8482116,
@@ -599,7 +673,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.331,
-"american": 145
+"american": 145,
+"scored": 1
 },
 {
 "id": 8478469,
@@ -607,7 +682,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.097,
-"american": 600
+"american": 600,
+"scored": 0
 },
 {
 "id": 8482095,
@@ -615,7 +691,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.06,
-"american": 1500
+"american": 1500,
+"scored": 0
 },
 {
 "id": 8484321,
@@ -623,7 +700,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.022,
-"american": 2200
+"american": 2200,
+"scored": 0
 },
 {
 "id": 8482105,
@@ -631,7 +709,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.141,
-"american": 475
+"american": 475,
+"scored": 1
 },
 {
 "id": 8482245,
@@ -639,7 +718,8 @@
 "team": "OTT",
 "gameId": 2026020487,
 "pModel": 0.051,
-"american": 1600
+"american": 1600,
+"scored": null
 },
 {
 "id": 8474189,
@@ -647,7 +727,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.104,
-"american": 800
+"american": 800,
+"scored": 0
 },
 {
 "id": 8478147,
@@ -655,7 +736,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.038,
-"american": 1300
+"american": 1300,
+"scored": 0
 },
 {
 "id": 8483771,
@@ -663,7 +745,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.145,
-"american": 750
+"american": 750,
+"scored": 0
 },
 {
 "id": 8477932,
@@ -671,7 +754,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.068,
-"american": 800
+"american": 800,
+"scored": 0
 },
 {
 "id": 8475462,
@@ -679,7 +763,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.023,
-"american": 3000
+"american": 3000,
+"scored": null
 },
 {
 "id": 8475179,
@@ -687,7 +772,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.038,
-"american": 2200
+"american": 2200,
+"scored": 0
 },
 {
 "id": 8478859,
@@ -695,7 +781,8 @@
 "team": "FLA",
 "gameId": 2026020488,
 "pModel": 0.067,
-"american": 1500
+"american": 1500,
+"scored": 0
 }
 ]
 }
