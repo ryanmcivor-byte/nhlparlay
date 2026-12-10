@@ -20951,5 +20951,358 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-09": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Goals in 2 straight",
+      "goals": null,
+      "home": false,
+      "id": 8484227,
+      "name": "Will Smith",
+      "opp": "LAK",
+      "result": "pending",
+      "team": "SJS"
+     },
+     {
+      "fact": "Owns Bobrovsky: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8473994,
+      "name": "Jamie Benn",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "DAL"
+     },
+     {
+      "fact": "Owns Hellebuyck: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8477456,
+      "name": "J.T. Compher",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "DET"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Still chasing goal #1",
+      "goals": 0,
+      "home": true,
+      "id": 8484987,
+      "name": "Anton Silaev",
+      "opp": "DET",
+      "result": "loss",
+      "team": "NJD"
+     },
+     {
+      "fact": "Birthday twin with Jacob Trouba",
+      "goals": null,
+      "home": true,
+      "id": 8481532,
+      "name": "Alex Turcotte",
+      "opp": "SJS",
+      "result": "pending",
+      "team": "LAK"
+     },
+     {
+      "fact": "5 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8478420,
+      "name": "Mikko Rantanen",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "DAL"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": true,
+      "id": 8480027,
+      "name": "Jason Robertson",
+      "opp": "TOR",
+      "result": "win",
+      "team": "DAL"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Askarov: 5 goals",
+      "goals": null,
+      "home": true,
+      "id": 8477960,
+      "name": "Adrian Kempe",
+      "opp": "SJS",
+      "result": "pending",
+      "team": "LAK"
+     },
+     {
+      "fact": "Owns Tarasov: 3 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8481559,
+      "name": "Jack Hughes",
+      "opp": "DET",
+      "result": "loss",
+      "team": "NJD"
+     },
+     {
+      "fact": "Owns Oettinger: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8480893,
+      "name": "Kirill Marchenko",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "TOR"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8478042,
+      "name": "Viktor Arvidsson",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "DET"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 1,
+      "home": true,
+      "id": 8480027,
+      "name": "Jason Robertson",
+      "opp": "TOR",
+      "result": "win",
+      "team": "DAL"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": null,
+      "home": false,
+      "id": 8484801,
+      "name": "Macklin Celebrini",
+      "opp": "LAK",
+      "result": "pending",
+      "team": "SJS"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": false,
+      "id": 8479337,
+      "name": "Alex DeBrincat",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "DET"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Kiefer Sherwood",
+      "goals": null,
+      "home": true,
+      "id": 8479675,
+      "name": "Trevor Moore",
+      "opp": "SJS",
+      "result": "pending",
+      "team": "LAK"
+     },
+     {
+      "fact": "Birthday twin with Nico Hischier",
+      "goals": 0,
+      "home": false,
+      "id": 8481607,
+      "name": "Albert Johansson",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "DET"
+     },
+     {
+      "fact": "DAL drafted him",
+      "goals": 0,
+      "home": false,
+      "id": 8477426,
+      "name": "Nick Paul",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "TOR"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8478414,
+      "name": "Timo Meier",
+      "opp": "DET",
+      "result": "win",
+      "team": "NJD"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": null,
+      "home": false,
+      "id": 8478975,
+      "name": "Mason Marchment",
+      "opp": "LAK",
+      "result": "pending",
+      "team": "SJS"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8482740,
+      "name": "Wyatt Johnston",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "DAL"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 6,
+    "P": 0,
+    "W": 1,
+    "legs": [
+     {
+      "american": 125,
+      "fact": "Best short-price value: +125",
+      "goals": 1,
+      "home": true,
+      "id": 8480027,
+      "name": "Jason Robertson",
+      "opp": "TOR",
+      "result": "win",
+      "team": "DAL",
+      "units": 1.25
+     },
+     {
+      "american": 200,
+      "fact": "Best short-price value: +200",
+      "goals": 0,
+      "home": false,
+      "id": 8479337,
+      "name": "Alex DeBrincat",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "DET",
+      "units": -1.0
+     },
+     {
+      "american": 230,
+      "fact": "Best mid-price value: +230",
+      "goals": 0,
+      "home": false,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 275,
+      "fact": "Best mid-price value: +275",
+      "goals": 0,
+      "home": false,
+      "id": 8475166,
+      "name": "John Tavares",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 360,
+      "fact": "Best mid-price value: +360",
+      "goals": 0,
+      "home": false,
+      "id": 8478458,
+      "name": "Jack Roslovic",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 750,
+      "fact": "Best longshot value: +750",
+      "goals": 0,
+      "home": true,
+      "id": 8474102,
+      "name": "David Perron",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "DAL",
+      "units": -1.0
+     },
+     {
+      "american": 900,
+      "fact": "Best longshot value: +900",
+      "goals": 0,
+      "home": false,
+      "id": 8476927,
+      "name": "Teddy Blueger",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -4.75
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8478449,
+      "name": "Roope Hintz",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "DAL"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
