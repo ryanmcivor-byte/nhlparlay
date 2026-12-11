@@ -21304,5 +21304,285 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-10": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Career game #500",
+      "goals": 0,
+      "home": false,
+      "id": 8478413,
+      "name": "Jordan Greenway",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "CHI"
+     },
+     {
+      "fact": "Drama alert",
+      "goals": 0,
+      "home": false,
+      "id": 8476880,
+      "name": "Tom Wilson",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8480068,
+      "name": "Ryan Poehling",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Owns Vasilevskiy: 4 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8479987,
+      "name": "Morgan Geekie",
+      "opp": "TBL",
+      "result": "win",
+      "team": "BOS"
+     },
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 1,
+      "home": false,
+      "id": 8481553,
+      "name": "Bobby Brink",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "MIN"
+     },
+     {
+      "fact": "One away from goal #50",
+      "goals": 1,
+      "home": true,
+      "id": 8480289,
+      "name": "Morgan Barron",
+      "opp": "CHI",
+      "result": "win",
+      "team": "WPG"
+     }
+    ],
+    "result": "W"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "BUF",
+      "result": "win",
+      "team": "EDM"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Talbot: 8 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "MIN"
+     },
+     {
+      "fact": "Owns Knight: 7 goals",
+      "goals": 2,
+      "home": true,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "CHI",
+      "result": "win",
+      "team": "WPG"
+     },
+     {
+      "fact": "Owns Saros: 7 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8478444,
+      "name": "Brock Boeser",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 18 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8482259,
+      "name": "Bobby McMann",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8482699,
+      "name": "Dylan Guenther",
+      "opp": "STL",
+      "result": "win",
+      "team": "UTA"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "BUF",
+      "result": "win",
+      "team": "EDM"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "MTL",
+      "result": "win",
+      "team": "ANA"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8474564,
+      "name": "Steven Stamkos",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "NSH"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "BUF drafted him",
+      "goals": 0,
+      "home": false,
+      "id": 8482759,
+      "name": "Viljami Marjala",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "Old team: MIN",
+      "goals": 2,
+      "home": true,
+      "id": 8475745,
+      "name": "Charlie Coyle",
+      "opp": "MIN",
+      "result": "win",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Birthday twin with Shane Pinto",
+      "goals": 0,
+      "home": false,
+      "id": 8476881,
+      "name": "Tomas Hertl",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "VGK"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8476892,
+      "name": "Colton Parayko",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "STL"
+     },
+     {
+      "fact": "5 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8477986,
+      "name": "Brandon Montour",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8478483,
+      "name": "Mitch Marner",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "VGK"
+     }
+    ],
+    "result": "L"
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": false,
+      "id": 8477527,
+      "name": "Ross Johnston",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "STL"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
