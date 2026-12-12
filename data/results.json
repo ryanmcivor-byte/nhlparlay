@@ -21584,5 +21584,371 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-11": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Owns Askarov: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8475287,
+      "name": "Erik Haula",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "LAK"
+     },
+     {
+      "fact": "Drama alert",
+      "goals": 0,
+      "home": true,
+      "id": 8484387,
+      "name": "Matvei Michkov",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "PHI"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8476468,
+      "name": "J.T. Miller",
+      "opp": "DET",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Owns Askarov: 5 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8477960,
+      "name": "Adrian Kempe",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "LAK"
+     },
+     {
+      "fact": "14 shots in his last 3",
+      "goals": 0,
+      "home": false,
+      "id": 8485366,
+      "name": "Matthew Schaefer",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "NYI"
+     },
+     {
+      "fact": "Drama alert",
+      "goals": 0,
+      "home": false,
+      "id": 8477969,
+      "name": "Marcus Pettersson",
+      "opp": "DET",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": true,
+      "id": 8484801,
+      "name": "Macklin Celebrini",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Askarov: 5 goals",
+      "goals": null,
+      "home": false,
+      "id": 8482124,
+      "name": "Quinton Byfield",
+      "opp": "SJS",
+      "result": "void",
+      "team": "LAK",
+      "why": "Didn't dress"
+     },
+     {
+      "fact": "Owns Korpisalo: 4 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8482078,
+      "name": "Lucas Raymond",
+      "opp": "NYR",
+      "result": "win",
+      "team": "DET"
+     },
+     {
+      "fact": "Owns Kochetkov: 3 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8477500,
+      "name": "Bo Horvat",
+      "opp": "CAR",
+      "result": "win",
+      "team": "NYI"
+     }
+    ],
+    "result": "W"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 3,
+      "home": true,
+      "id": 8482159,
+      "name": "Tyson Foerster",
+      "opp": "CGY",
+      "result": "win",
+      "team": "PHI"
+     },
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8478042,
+      "name": "Viktor Arvidsson",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "DET"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": true,
+      "id": 8484801,
+      "name": "Macklin Celebrini",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "SJS"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 2nd line \u00b7 PP1",
+      "goals": 1,
+      "home": true,
+      "id": 8479337,
+      "name": "Alex DeBrincat",
+      "opp": "NYR",
+      "result": "win",
+      "team": "DET"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": true,
+      "id": 8480830,
+      "name": "Andrei Svechnikov",
+      "opp": "NYI",
+      "result": "win",
+      "team": "CAR"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Shayne Gostisbehere",
+      "goals": 0,
+      "home": false,
+      "id": 8477018,
+      "name": "Ben Hutton",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "NYI"
+     },
+     {
+      "fact": "Birthday twin with Brennan Othmann",
+      "goals": 0,
+      "home": true,
+      "id": 8481546,
+      "name": "Cam York",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "PHI"
+     },
+     {
+      "fact": "Birthday twin with Trevor Moore",
+      "goals": 0,
+      "home": true,
+      "id": 8480748,
+      "name": "Kiefer Sherwood",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8480797,
+      "name": "Joel Farabee",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "CGY"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8478427,
+      "name": "Sebastian Aho",
+      "opp": "NYI",
+      "result": "win",
+      "team": "CAR"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 1,
+      "home": true,
+      "id": 8486103,
+      "name": "Ivar Stenberg",
+      "opp": "LAK",
+      "result": "win",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 4,
+    "P": 1,
+    "W": 2,
+    "legs": [
+     {
+      "american": 110,
+      "fact": "Best short-price value: +110",
+      "goals": 0,
+      "home": true,
+      "id": 8484801,
+      "name": "Macklin Celebrini",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "SJS",
+      "units": -1.0
+     },
+     {
+      "american": 165,
+      "fact": "Best short-price value: +165",
+      "goals": 1,
+      "home": true,
+      "id": 8479337,
+      "name": "Alex DeBrincat",
+      "opp": "NYR",
+      "result": "win",
+      "team": "DET",
+      "units": 1.65
+     },
+     {
+      "american": 250,
+      "fact": "Best mid-price value: +250",
+      "goals": 1,
+      "home": false,
+      "id": 8477500,
+      "name": "Bo Horvat",
+      "opp": "CAR",
+      "result": "win",
+      "team": "NYI",
+      "units": 2.5
+     },
+     {
+      "american": 425,
+      "fact": "Best mid-price value: +425",
+      "goals": 0,
+      "home": false,
+      "id": 8481601,
+      "name": "Simon Holmstrom",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "NYI",
+      "units": -1.0
+     },
+     {
+      "american": 425,
+      "fact": "Best mid-price value: +425",
+      "goals": 0,
+      "home": false,
+      "id": 8485388,
+      "name": "Victor Eklund",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "NYI",
+      "units": -1.0
+     },
+     {
+      "american": 650,
+      "fact": "Best longshot value: +650",
+      "goals": 0,
+      "home": false,
+      "id": 8482476,
+      "name": "Emil Heineman",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "NYI",
+      "units": -1.0
+     },
+     {
+      "american": 650,
+      "fact": "Best longshot value: +650",
+      "goals": null,
+      "home": false,
+      "id": 8478446,
+      "name": "Glenn Gawdin",
+      "opp": "DET",
+      "result": "void",
+      "team": "NYR",
+      "units": 0.0,
+      "why": "Didn't dress"
+     }
+    ],
+    "result": "singles",
+    "units": 0.15
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": null,
+      "home": true,
+      "id": 8475235,
+      "name": "Nicolas Deslauriers",
+      "opp": "NYI",
+      "result": "void",
+      "team": "CAR",
+      "why": "Didn't dress"
+     }
+    ],
+    "result": "P"
+   }
+  }
  }
 }
