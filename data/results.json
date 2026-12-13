@@ -21958,12 +21958,12 @@
     "legs": [
      {
       "fact": "4 goals in his last 5",
-      "goals": null,
+      "goals": 1,
       "home": true,
       "id": 8482155,
       "name": "Alex Laferriere",
       "opp": "VAN",
-      "result": "pending",
+      "result": "win",
       "team": "LAK"
      },
      {
@@ -21993,12 +21993,12 @@
     "legs": [
      {
       "fact": "Goals in 2 straight",
-      "goals": null,
+      "goals": 0,
       "home": true,
       "id": 8478550,
       "name": "Artemi Panarin",
       "opp": "VAN",
-      "result": "pending",
+      "result": "loss",
       "team": "LAK"
      },
      {
@@ -22063,12 +22063,12 @@
      },
      {
       "fact": "Owns Grubauer: 4 goals",
-      "goals": null,
+      "goals": 0,
       "home": false,
       "id": 8474600,
       "name": "Roman Josi",
       "opp": "SEA",
-      "result": "pending",
+      "result": "loss",
       "team": "NSH"
      }
     ],
@@ -22149,12 +22149,12 @@
     "legs": [
      {
       "fact": "Birthday twin with Braeden Cootes",
-      "goals": null,
+      "goals": 0,
       "home": true,
       "id": 8482730,
       "name": "Brandt Clarke",
       "opp": "VAN",
-      "result": "pending",
+      "result": "loss",
       "team": "LAK"
      },
      {
@@ -22184,12 +22184,12 @@
     "legs": [
      {
       "fact": "Goals in 3 straight",
-      "goals": null,
+      "goals": 0,
       "home": false,
       "id": 8476539,
       "name": "Jonathan Marchessault",
       "opp": "SEA",
-      "result": "pending",
+      "result": "loss",
       "team": "NSH"
      },
      {
@@ -22213,7 +22213,7 @@
       "team": "DAL"
      }
     ],
-    "result": "pending"
+    "result": "L"
    },
    "scammer": {
     "L": 4,
