@@ -22326,5 +22326,369 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-13": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "3-game point streak",
+      "goals": 0,
+      "home": false,
+      "id": 8478401,
+      "name": "Pavel Zacha",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "BOS"
+     },
+     {
+      "fact": "Birthday twin with Joseph Veleno",
+      "goals": 0,
+      "home": false,
+      "id": 8478500,
+      "name": "Ivan Provorov",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Still chasing goal #1",
+      "goals": 0,
+      "home": false,
+      "id": 8484238,
+      "name": "Anton Wahlberg",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "One point from #100",
+      "goals": 0,
+      "home": true,
+      "id": 8478057,
+      "name": "Dakota Joshua",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8478427,
+      "name": "Sebastian Aho",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "CAR"
+     },
+     {
+      "fact": "It's his birthday",
+      "goals": 1,
+      "home": true,
+      "id": 8475765,
+      "name": "Vladimir Tarasenko",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "TOR",
+      "result": "win",
+      "team": "ANA"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Binnington: 4 goals",
+      "goals": 2,
+      "home": false,
+      "id": 8478010,
+      "name": "Brayden Point",
+      "opp": "STL",
+      "result": "win",
+      "team": "TBL"
+     },
+     {
+      "fact": "Owns Korpisalo: 4 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8484166,
+      "name": "Adam Fantilli",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Owns Bobrovsky: 3 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "TOR",
+      "result": "win",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 1,
+      "home": false,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "STL",
+      "result": "win",
+      "team": "TBL"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8478178,
+      "name": "Darren Raddysh",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "TOR"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": true,
+      "id": 8479318,
+      "name": "Auston Matthews",
+      "opp": "ANA",
+      "result": "win",
+      "team": "TOR"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8479987,
+      "name": "Morgan Geekie",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "BOS"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": true,
+      "id": 8476459,
+      "name": "Mika Zibanejad",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Hometown game",
+      "goals": 0,
+      "home": false,
+      "id": 8484762,
+      "name": "Beckett Sennecke",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Old team: BOS",
+      "goals": 0,
+      "home": true,
+      "id": 8475791,
+      "name": "Taylor Hall",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "CAR"
+     },
+     {
+      "fact": "Old team: CBJ",
+      "goals": 0,
+      "home": true,
+      "id": 8478882,
+      "name": "Vladislav Gavrikov",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "6 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8482157,
+      "name": "Will Cuylle",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "NYR"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8482809,
+      "name": "Jackson Blake",
+      "opp": "BOS",
+      "result": "win",
+      "team": "CAR"
+     },
+     {
+      "fact": "5 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8483516,
+      "name": "Jimmy Snuggerud",
+      "opp": "TBL",
+      "result": "win",
+      "team": "STL"
+     }
+    ],
+    "result": "W"
+   },
+   "scammer": {
+    "L": 6,
+    "P": 0,
+    "W": 1,
+    "legs": [
+     {
+      "american": 110,
+      "fact": "Best short-price value: +110",
+      "goals": 1,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "TOR",
+      "result": "win",
+      "team": "ANA",
+      "units": 1.1
+     },
+     {
+      "american": 190,
+      "fact": "Best short-price value: +190",
+      "goals": 0,
+      "home": true,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 220,
+      "fact": "Best mid-price value: +220",
+      "goals": 0,
+      "home": true,
+      "id": 8475166,
+      "name": "John Tavares",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 245,
+      "fact": "Best mid-price value: +245",
+      "goals": 0,
+      "home": false,
+      "id": 8479987,
+      "name": "Morgan Geekie",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "BOS",
+      "units": -1.0
+     },
+     {
+      "american": 425,
+      "fact": "Best mid-price value: +425",
+      "goals": 0,
+      "home": false,
+      "id": 8485395,
+      "name": "James Hagens",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "BOS",
+      "units": -1.0
+     },
+     {
+      "american": 750,
+      "fact": "Best longshot value: +750",
+      "goals": 0,
+      "home": false,
+      "id": 8483505,
+      "name": "Matthew Poitras",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "BOS",
+      "units": -1.0
+     },
+     {
+      "american": 800,
+      "fact": "Best longshot value: +800",
+      "goals": 0,
+      "home": false,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -4.9
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": null,
+      "home": true,
+      "id": 8480762,
+      "name": "Eric Robinson",
+      "opp": "BOS",
+      "result": "void",
+      "team": "CAR",
+      "why": "Didn't dress"
+     }
+    ],
+    "result": "P"
+   }
+  }
  }
 }
