@@ -22690,5 +22690,359 @@
     "result": "P"
    }
   }
+ },
+ "2026-12-14": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Old team: VAN",
+      "goals": null,
+      "home": true,
+      "id": 8475726,
+      "name": "Tyler Toffoli",
+      "opp": "VAN",
+      "result": "void",
+      "team": "SJS",
+      "why": "Didn't dress"
+     },
+     {
+      "fact": "Owns Markstrom: 3 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8481533,
+      "name": "Trevor Zegras",
+      "opp": "FLA",
+      "result": "win",
+      "team": "PHI"
+     },
+     {
+      "fact": "Career game #100",
+      "goals": 0,
+      "home": false,
+      "id": 8483468,
+      "name": "Jiri Kulich",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 2,
+      "home": true,
+      "id": 8484227,
+      "name": "Will Smith",
+      "opp": "VAN",
+      "result": "win",
+      "team": "SJS"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8484387,
+      "name": "Matvei Michkov",
+      "opp": "FLA",
+      "result": "win",
+      "team": "PHI"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 1,
+      "home": false,
+      "id": 8484145,
+      "name": "Zach Benson",
+      "opp": "OTT",
+      "result": "win",
+      "team": "BUF"
+     }
+    ],
+    "result": "W"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Woll: 7 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8477409,
+      "name": "Carter Verhaeghe",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Owns Wedgewood: 6 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8482699,
+      "name": "Dylan Guenther",
+      "opp": "COL",
+      "result": "win",
+      "team": "UTA"
+     },
+     {
+      "fact": "Owns Askarov: 4 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8482079,
+      "name": "Marco Rossi",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8482659,
+      "name": "Josh Doan",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": true,
+      "id": 8484801,
+      "name": "Macklin Celebrini",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Same name across the ice",
+      "goals": 0,
+      "home": false,
+      "id": 8477953,
+      "name": "Kasperi Kapanen",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "Birthday twin with Brett Kulak",
+      "goals": 0,
+      "home": false,
+      "id": 8480855,
+      "name": "Jack McBain",
+      "opp": "COL",
+      "result": "loss",
+      "team": "UTA"
+     },
+     {
+      "fact": "Revenge game vs BUF",
+      "goals": 0,
+      "home": true,
+      "id": 8481528,
+      "name": "Dylan Cozens",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "OTT"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "Two goals last game",
+      "goals": 0,
+      "home": false,
+      "id": 8478474,
+      "name": "Lawson Crouse",
+      "opp": "COL",
+      "result": "loss",
+      "team": "UTA"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 1,
+      "home": true,
+      "id": 8477946,
+      "name": "Dylan Larkin",
+      "opp": "EDM",
+      "result": "win",
+      "team": "MTL"
+     },
+     {
+      "fact": "Goals in 4 straight",
+      "goals": 1,
+      "home": true,
+      "id": 8486103,
+      "name": "Ivar Stenberg",
+      "opp": "VAN",
+      "result": "win",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 7,
+    "P": 0,
+    "W": 0,
+    "legs": [
+     {
+      "american": -105,
+      "fact": "Best short-price value: -105",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     },
+     {
+      "american": 170,
+      "fact": "Best short-price value: +170",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "BUF",
+      "units": -1.0
+     },
+     {
+      "american": 210,
+      "fact": "Best mid-price value: +210",
+      "goals": 0,
+      "home": false,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 330,
+      "fact": "Best mid-price value: +330",
+      "goals": 0,
+      "home": false,
+      "id": 8473419,
+      "name": "Brad Marchand",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 475,
+      "fact": "Best mid-price value: +475",
+      "goals": 0,
+      "home": false,
+      "id": 8482113,
+      "name": "Anton Lundell",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 550,
+      "fact": "Best longshot value: +550",
+      "goals": 0,
+      "home": true,
+      "id": 8483787,
+      "name": "Cole Knuble",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "PHI",
+      "units": -1.0
+     },
+     {
+      "american": 1200,
+      "fact": "Best longshot value: +1200",
+      "goals": 0,
+      "home": true,
+      "id": 8477948,
+      "name": "Travis Sanheim",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "PHI",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -7.0
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 1,
+      "home": false,
+      "id": 8480839,
+      "name": "Rasmus Dahlin",
+      "opp": "OTT",
+      "result": "win",
+      "team": "BUF"
+     }
+    ],
+    "result": "W"
+   }
+  }
  }
 }
