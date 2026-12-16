@@ -23044,5 +23044,378 @@
     "result": "W"
    }
   }
+ },
+ "2026-12-15": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Just scored on SEA",
+      "goals": 0,
+      "home": true,
+      "id": 8482145,
+      "name": "Mavrik Bourque",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Birthday twin with Sam O'Reilly",
+      "goals": 0,
+      "home": true,
+      "id": 8483487,
+      "name": "Rutger McGroarty",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Birthday twin with Dmitri Voronkov",
+      "goals": 0,
+      "home": false,
+      "id": 8473533,
+      "name": "Jordan Staal",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "CAR"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8477495,
+      "name": "Seth Jones",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Playing with a heavy heart",
+      "goals": 0,
+      "home": false,
+      "id": 8478178,
+      "name": "Darren Raddysh",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "TOR"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WPG"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Swayman: 9 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "BOS",
+      "result": "win",
+      "team": "FLA"
+     },
+     {
+      "fact": "Owns Kuemper: 5 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8479337,
+      "name": "Alex DeBrincat",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "DET"
+     },
+     {
+      "fact": "Owns Thompson: 5 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8480027,
+      "name": "Jason Robertson",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "DAL"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 8 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8478042,
+      "name": "Viktor Arvidsson",
+      "opp": "LAK",
+      "result": "win",
+      "team": "DET"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8476887,
+      "name": "Filip Forsberg",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8477949,
+      "name": "Alex Tuch",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "WSH"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 1,
+      "home": true,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "CGY",
+      "result": "win",
+      "team": "BUF"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 1st line \u00b7 PP1",
+      "goals": 0,
+      "home": false,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Bobby McMann",
+      "goals": 0,
+      "home": true,
+      "id": 8480246,
+      "name": "Nick Perbix",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Birthday twin with Ilya Protas",
+      "goals": 0,
+      "home": true,
+      "id": 8473994,
+      "name": "Jamie Benn",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "DAL"
+     },
+     {
+      "fact": "Birthday twin with Ben Kindel",
+      "goals": 0,
+      "home": false,
+      "id": 8481719,
+      "name": "Max Crozier",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 2,
+      "home": false,
+      "id": 8482809,
+      "name": "Jackson Blake",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "CAR"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8484797,
+      "name": "Konsta Helenius",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 0,
+      "home": true,
+      "id": 8478414,
+      "name": "Timo Meier",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "NJD"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 4,
+    "P": 0,
+    "W": 3,
+    "legs": [
+     {
+      "american": 105,
+      "fact": "Best short-price value: +105",
+      "goals": 0,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WPG",
+      "units": -1.0
+     },
+     {
+      "american": 120,
+      "fact": "Best short-price value: +120",
+      "goals": 1,
+      "home": true,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "CGY",
+      "result": "win",
+      "team": "BUF",
+      "units": 1.2
+     },
+     {
+      "american": 250,
+      "fact": "Best mid-price value: +250",
+      "goals": 0,
+      "home": false,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 320,
+      "fact": "Best mid-price value: +320",
+      "goals": 0,
+      "home": true,
+      "id": 8477511,
+      "name": "Anthony Mantha",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "NJD",
+      "units": -1.0
+     },
+     {
+      "american": 425,
+      "fact": "Best mid-price value: +425",
+      "goals": 1,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "DAL",
+      "result": "win",
+      "team": "WSH",
+      "units": 4.25
+     },
+     {
+      "american": 550,
+      "fact": "Best longshot value: +550",
+      "goals": 1,
+      "home": false,
+      "id": 8481656,
+      "name": "Aliaksei Protas",
+      "opp": "DAL",
+      "result": "win",
+      "team": "WSH",
+      "units": 5.5
+     },
+     {
+      "american": 650,
+      "fact": "Best longshot value: +650",
+      "goals": 0,
+      "home": true,
+      "id": 8480459,
+      "name": "Pius Suter",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "STL",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": 6.95
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8483516,
+      "name": "Jimmy Snuggerud",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "STL"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
