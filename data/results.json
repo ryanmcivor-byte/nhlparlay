@@ -24131,5 +24131,378 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-18": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "FIRST game vs his old team",
+      "goals": 1,
+      "home": true,
+      "id": 8477444,
+      "name": "Andre Burakovsky",
+      "opp": "CHI",
+      "result": "win",
+      "team": "OTT"
+     },
+     {
+      "fact": "Owns Wedgewood: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8480762,
+      "name": "Eric Robinson",
+      "opp": "COL",
+      "result": "loss",
+      "team": "CAR"
+     },
+     {
+      "fact": "Two goals last game",
+      "goals": 0,
+      "home": true,
+      "id": 8475722,
+      "name": "Jason Zucker",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8484762,
+      "name": "Beckett Sennecke",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8476539,
+      "name": "Jonathan Marchessault",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "4-game point streak",
+      "goals": 0,
+      "home": false,
+      "id": 8478042,
+      "name": "Viktor Arvidsson",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "DET"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Tarasov: 4 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8478439,
+      "name": "Travis Konecny",
+      "opp": "DET",
+      "result": "loss",
+      "team": "PHI"
+     },
+     {
+      "fact": "Owns Sorokin: 4 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8476881,
+      "name": "Tomas Hertl",
+      "opp": "NYI",
+      "result": "win",
+      "team": "VGK"
+     },
+     {
+      "fact": "Owns Husso: 3 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8481477,
+      "name": "Nico Sturm",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 1,
+      "home": false,
+      "id": 8476887,
+      "name": "Filip Forsberg",
+      "opp": "NYR",
+      "result": "win",
+      "team": "NSH"
+     },
+     {
+      "fact": "Due: 7 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8482659,
+      "name": "Josh Doan",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8481557,
+      "name": "Matt Boldy",
+      "opp": "ANA",
+      "result": "win",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": true,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "MTL",
+      "result": "win",
+      "team": "BUF"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": false,
+      "id": 8474564,
+      "name": "Steven Stamkos",
+      "opp": "NYR",
+      "result": "win",
+      "team": "NSH"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Hometown game",
+      "goals": 1,
+      "home": false,
+      "id": 8480835,
+      "name": "Jack Drury",
+      "opp": "NYR",
+      "result": "win",
+      "team": "NSH"
+     },
+     {
+      "fact": "Old team: MIN",
+      "goals": 0,
+      "home": false,
+      "id": 8475798,
+      "name": "Mikael Granlund",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Birthday twin with Keegan Kolesar",
+      "goals": 0,
+      "home": true,
+      "id": 8482142,
+      "name": "Jamie Drysdale",
+      "opp": "DET",
+      "result": "loss",
+      "team": "PHI"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8484387,
+      "name": "Matvei Michkov",
+      "opp": "DET",
+      "result": "loss",
+      "team": "PHI"
+     },
+     {
+      "fact": "4-game point streak",
+      "goals": 0,
+      "home": true,
+      "id": 8480839,
+      "name": "Rasmus Dahlin",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Two goals last game",
+      "goals": 0,
+      "home": true,
+      "id": 8482116,
+      "name": "Tim St\u00fctzle",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "OTT"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 6,
+    "P": 0,
+    "W": 1,
+    "legs": [
+     {
+      "american": 125,
+      "fact": "Best short-price value: +125",
+      "goals": 0,
+      "home": false,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     },
+     {
+      "american": 125,
+      "fact": "Best short-price value: +125",
+      "goals": 1,
+      "home": true,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "MTL",
+      "result": "win",
+      "team": "BUF",
+      "units": 1.25
+     },
+     {
+      "american": 280,
+      "fact": "Best mid-price value: +280",
+      "goals": 0,
+      "home": false,
+      "id": 8484390,
+      "name": "Roman Kantserov",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "CHI",
+      "units": -1.0
+     },
+     {
+      "american": 280,
+      "fact": "Best mid-price value: +280",
+      "goals": 0,
+      "home": false,
+      "id": 8482093,
+      "name": "Seth Jarvis",
+      "opp": "COL",
+      "result": "loss",
+      "team": "CAR",
+      "units": -1.0
+     },
+     {
+      "american": 500,
+      "fact": "Best mid-price value: +500",
+      "goals": 0,
+      "home": true,
+      "id": 8483833,
+      "name": "Atley Calvert",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "PIT",
+      "units": -1.0
+     },
+     {
+      "american": 600,
+      "fact": "Best longshot value: +600",
+      "goals": 0,
+      "home": false,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     },
+     {
+      "american": 800,
+      "fact": "Best longshot value: +800",
+      "goals": 0,
+      "home": false,
+      "id": 8476419,
+      "name": "Jean-Gabriel Pageau",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "NYI",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -4.75
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 1,
+      "home": true,
+      "id": 8486171,
+      "name": "T.J. Hughes",
+      "opp": "CAR",
+      "result": "win",
+      "team": "COL"
+     }
+    ],
+    "result": "W"
+   }
+  }
  }
 }
