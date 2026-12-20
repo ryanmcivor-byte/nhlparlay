@@ -24504,5 +24504,368 @@
     "result": "W"
    }
   }
+ },
+ "2026-12-19": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Owns Allen: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8479999,
+      "name": "Casey Mittelstadt",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "BOS"
+     },
+     {
+      "fact": "5-game point streak",
+      "goals": 1,
+      "home": false,
+      "id": 8480018,
+      "name": "Nick Suzuki",
+      "opp": "MIN",
+      "result": "win",
+      "team": "MTL"
+     },
+     {
+      "fact": "Birthday twin with Michael Misa",
+      "goals": 0,
+      "home": true,
+      "id": 8483678,
+      "name": "Elias Pettersson",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Number matches his age",
+      "goals": 0,
+      "home": false,
+      "id": 8484938,
+      "name": "Arttu Hyry",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "DAL"
+     },
+     {
+      "fact": "13 shots in his last 3",
+      "goals": 0,
+      "home": true,
+      "id": 8482113,
+      "name": "Anton Lundell",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Revenge game vs BOS",
+      "goals": 0,
+      "home": true,
+      "id": 8480003,
+      "name": "Jesper Boqvist",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "NJD"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": true,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Oettinger: 11 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "DAL",
+      "result": "win",
+      "team": "WPG"
+     },
+     {
+      "fact": "Owns Vejmelka: 6 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8478402,
+      "name": "Connor McDavid",
+      "opp": "UTA",
+      "result": "win",
+      "team": "EDM"
+     },
+     {
+      "fact": "Owns Askarov: 4 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8482079,
+      "name": "Marco Rossi",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8477949,
+      "name": "Alex Tuch",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": 2,
+      "home": false,
+      "id": 8476453,
+      "name": "Nikita Kucherov",
+      "opp": "TOR",
+      "result": "win",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": true,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": false,
+      "id": 8480027,
+      "name": "Jason Robertson",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "DAL"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": false,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "MIN",
+      "result": "win",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Old team: NJD",
+      "goals": 0,
+      "home": false,
+      "id": 8478401,
+      "name": "Pavel Zacha",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "BOS"
+     },
+     {
+      "fact": "EDM drafted him",
+      "goals": 2,
+      "home": false,
+      "id": 8478507,
+      "name": "John Marino",
+      "opp": "EDM",
+      "result": "win",
+      "team": "UTA"
+     },
+     {
+      "fact": "Revenge game vs WSH",
+      "goals": 1,
+      "home": false,
+      "id": 8481580,
+      "name": "Connor McMichael",
+      "opp": "WSH",
+      "result": "win",
+      "team": "STL"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8484227,
+      "name": "Will Smith",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "SJS"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8482177,
+      "name": "Marat Khusnutdinov",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "BOS"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 0,
+      "home": true,
+      "id": 8483432,
+      "name": "Luca Del Bel Belluz",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "CBJ"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 5,
+    "P": 0,
+    "W": 2,
+    "legs": [
+     {
+      "american": -110,
+      "fact": "Best short-price value: -110",
+      "goals": 0,
+      "home": true,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     },
+     {
+      "american": 115,
+      "fact": "Best short-price value: +115",
+      "goals": 1,
+      "home": true,
+      "id": 8478402,
+      "name": "Connor McDavid",
+      "opp": "UTA",
+      "result": "win",
+      "team": "EDM",
+      "units": 1.15
+     },
+     {
+      "american": 235,
+      "fact": "Best mid-price value: +235",
+      "goals": 0,
+      "home": true,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 360,
+      "fact": "Best mid-price value: +360",
+      "goals": 0,
+      "home": true,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "STL",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 390,
+      "fact": "Best mid-price value: +390",
+      "goals": 1,
+      "home": true,
+      "id": 8477511,
+      "name": "Anthony Mantha",
+      "opp": "BOS",
+      "result": "win",
+      "team": "NJD",
+      "units": 3.9
+     },
+     {
+      "american": 550,
+      "fact": "Best longshot value: +550",
+      "goals": 0,
+      "home": true,
+      "id": 8481716,
+      "name": "Dmitri Voronkov",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "CBJ",
+      "units": -1.0
+     },
+     {
+      "american": 650,
+      "fact": "Best longshot value: +650",
+      "goals": 0,
+      "home": true,
+      "id": 8483512,
+      "name": "Matt Savoie",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": 0.05
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": false,
+      "id": 8482964,
+      "name": "Arber Xhekaj",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
