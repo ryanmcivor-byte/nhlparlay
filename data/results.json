@@ -25240,5 +25240,368 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-21": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Owns Markstrom: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8475764,
+      "name": "Cam Fowler",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "STL"
+     },
+     {
+      "fact": "Still chasing goal #1",
+      "goals": 0,
+      "home": false,
+      "id": 8485469,
+      "name": "Jack Williams",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Birthday twin with K'Andre Miller",
+      "goals": 0,
+      "home": true,
+      "id": 8475188,
+      "name": "Brayden McNabb",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "VGK"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Hometown game",
+      "goals": 0,
+      "home": false,
+      "id": 8479385,
+      "name": "Jordan Kyrou",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "One point from #500",
+      "goals": 1,
+      "home": false,
+      "id": 8480023,
+      "name": "Robert Thomas",
+      "opp": "FLA",
+      "result": "win",
+      "team": "STL"
+     },
+     {
+      "fact": "Owns Talbot: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8481533,
+      "name": "Trevor Zegras",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "PHI"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": true,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "STL",
+      "result": "win",
+      "team": "FLA"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Hill: 3 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8482093,
+      "name": "Seth Jarvis",
+      "opp": "VGK",
+      "result": "win",
+      "team": "CAR"
+     },
+     {
+      "fact": "Owns Woll: 3 goals",
+      "goals": 2,
+      "home": false,
+      "id": 8484166,
+      "name": "Adam Fantilli",
+      "opp": "PHI",
+      "result": "win",
+      "team": "CBJ"
+     },
+     {
+      "fact": "Owns Bobrovsky: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8476880,
+      "name": "Tom Wilson",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "WSH"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 7 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8477949,
+      "name": "Alex Tuch",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8478403,
+      "name": "Jack Eichel",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "VGK"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": true,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "STL",
+      "result": "win",
+      "team": "FLA"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": true,
+      "id": 8479318,
+      "name": "Auston Matthews",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": false,
+      "id": 8482699,
+      "name": "Dylan Guenther",
+      "opp": "VAN",
+      "result": "win",
+      "team": "UTA"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Old team: PHI",
+      "goals": 0,
+      "home": false,
+      "id": 8478500,
+      "name": "Ivan Provorov",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "CBJ"
+     },
+     {
+      "fact": "FIRST game vs his old team",
+      "goals": 0,
+      "home": true,
+      "id": 8479520,
+      "name": "Brandon Duhaime",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "Old team: STL",
+      "goals": 0,
+      "home": true,
+      "id": 8478859,
+      "name": "Niko Mikkola",
+      "opp": "STL",
+      "result": "loss",
+      "team": "FLA"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 0,
+      "home": true,
+      "id": 8475848,
+      "name": "Brendan Gallagher",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "VAN"
+     },
+     {
+      "fact": "3-game point streak",
+      "goals": 0,
+      "home": true,
+      "id": 8480801,
+      "name": "Brady Tkachuk",
+      "opp": "STL",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Goals in 3 straight",
+      "goals": 1,
+      "home": true,
+      "id": 8477989,
+      "name": "Christian Dvorak",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "PHI"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 5,
+    "P": 0,
+    "W": 2,
+    "legs": [
+     {
+      "american": 140,
+      "fact": "Best short-price value: +140",
+      "goals": 1,
+      "home": true,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "STL",
+      "result": "win",
+      "team": "FLA",
+      "units": 1.4
+     },
+     {
+      "american": 190,
+      "fact": "Best short-price value: +190",
+      "goals": 0,
+      "home": false,
+      "id": 8477949,
+      "name": "Alex Tuch",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 235,
+      "fact": "Best mid-price value: +235",
+      "goals": 0,
+      "home": true,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 310,
+      "fact": "Best mid-price value: +310",
+      "goals": 0,
+      "home": true,
+      "id": 8475166,
+      "name": "John Tavares",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 360,
+      "fact": "Best mid-price value: +360",
+      "goals": 0,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 550,
+      "fact": "Best longshot value: +550",
+      "goals": 1,
+      "home": true,
+      "id": 8483787,
+      "name": "Cole Knuble",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "PHI",
+      "units": 5.5
+     },
+     {
+      "american": 750,
+      "fact": "Best longshot value: +750",
+      "goals": 0,
+      "home": false,
+      "id": 8480459,
+      "name": "Pius Suter",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "STL",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": 1.9
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8476448,
+      "name": "William Karlsson",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "VGK"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
