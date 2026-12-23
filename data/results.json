@@ -25603,5 +25603,378 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-22": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Career game #700",
+      "goals": 0,
+      "home": true,
+      "id": 8477986,
+      "name": "Brandon Montour",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Birthday twin with A.J. Greer",
+      "goals": 0,
+      "home": false,
+      "id": 8477964,
+      "name": "Ivan Barbashev",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "VGK"
+     },
+     {
+      "fact": "Just scored on CBJ",
+      "goals": 1,
+      "home": false,
+      "id": 8482737,
+      "name": "Zachary Bolduc",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Jersey number = today's date",
+      "goals": 1,
+      "home": false,
+      "id": 8480459,
+      "name": "Pius Suter",
+      "opp": "TBL",
+      "result": "win",
+      "team": "STL"
+     },
+     {
+      "fact": "Owns Saros: 3 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8476460,
+      "name": "Mark Scheifele",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Just scored on NYR",
+      "goals": 0,
+      "home": false,
+      "id": 8480990,
+      "name": "Declan Chisholm",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "NJD"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": true,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Skinner: 8 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8476539,
+      "name": "Jonathan Marchessault",
+      "opp": "WPG",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Owns Hart: 5 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8484762,
+      "name": "Beckett Sennecke",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Owns Hofer: 4 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8481624,
+      "name": "Ilya Mikheyev",
+      "opp": "STL",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8481604,
+      "name": "Pavel Dorofeyev",
+      "opp": "NJD",
+      "result": "win",
+      "team": "NYR"
+     },
+     {
+      "fact": "Due: 7 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8478403,
+      "name": "Jack Eichel",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "VGK"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 1,
+      "home": false,
+      "id": 8478550,
+      "name": "Artemi Panarin",
+      "opp": "MIN",
+      "result": "win",
+      "team": "LAK"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": true,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "NSH",
+      "result": "win",
+      "team": "WPG"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 2,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "VGK",
+      "result": "win",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "FIRST game vs his old team",
+      "goals": 1,
+      "home": true,
+      "id": 8475799,
+      "name": "Nino Niederreiter",
+      "opp": "WPG",
+      "result": "win",
+      "team": "NSH"
+     },
+     {
+      "fact": "Revenge game vs SEA",
+      "goals": 0,
+      "home": false,
+      "id": 8478975,
+      "name": "Mason Marchment",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "SJS"
+     },
+     {
+      "fact": "Birthday twin with Justin Faulk",
+      "goals": 0,
+      "home": false,
+      "id": 8477426,
+      "name": "Nick Paul",
+      "opp": "DET",
+      "result": "loss",
+      "team": "TOR"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "5 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8482740,
+      "name": "Wyatt Johnston",
+      "opp": "CGY",
+      "result": "win",
+      "team": "DAL"
+     },
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8480023,
+      "name": "Robert Thomas",
+      "opp": "TBL",
+      "result": "loss",
+      "team": "STL"
+     },
+     {
+      "fact": "Just scored on NJD",
+      "goals": 0,
+      "home": true,
+      "id": 8481789,
+      "name": "Tye Kartye",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 4,
+    "P": 0,
+    "W": 3,
+    "legs": [
+     {
+      "american": 100,
+      "fact": "Best short-price value: +100",
+      "goals": 0,
+      "home": true,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "MIN",
+      "units": -1.0
+     },
+     {
+      "american": 135,
+      "fact": "Best short-price value: +135",
+      "goals": 1,
+      "home": false,
+      "id": 8478398,
+      "name": "Kyle Connor",
+      "opp": "NSH",
+      "result": "win",
+      "team": "WPG",
+      "units": 1.35
+     },
+     {
+      "american": 250,
+      "fact": "Best mid-price value: +250",
+      "goals": 0,
+      "home": false,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "DET",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 340,
+      "fact": "Best mid-price value: +340",
+      "goals": 1,
+      "home": false,
+      "id": 8475166,
+      "name": "John Tavares",
+      "opp": "DET",
+      "result": "win",
+      "team": "TOR",
+      "units": 3.4
+     },
+     {
+      "american": 360,
+      "fact": "Best mid-price value: +360",
+      "goals": 0,
+      "home": false,
+      "id": 8477511,
+      "name": "Anthony Mantha",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "NJD",
+      "units": -1.0
+     },
+     {
+      "american": 700,
+      "fact": "Best longshot value: +700",
+      "goals": 1,
+      "home": false,
+      "id": 8480459,
+      "name": "Pius Suter",
+      "opp": "TBL",
+      "result": "win",
+      "team": "STL",
+      "units": 7.0
+     },
+     {
+      "american": 700,
+      "fact": "Best longshot value: +700",
+      "goals": 0,
+      "home": true,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": 7.75
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8482758,
+      "name": "Ville Koivunen",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
