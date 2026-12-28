@@ -26349,5 +26349,359 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-27": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Just scored on BOS",
+      "goals": 0,
+      "home": true,
+      "id": 8481721,
+      "name": "Arseny Gritsyuk",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "NJD"
+     },
+     {
+      "fact": "Birthday twin with Taylor Raddysh",
+      "goals": 0,
+      "home": true,
+      "id": 8477527,
+      "name": "Ross Johnston",
+      "opp": "NYR",
+      "result": "loss",
+      "team": "STL"
+     },
+     {
+      "fact": "15 shots in his last 3",
+      "goals": 0,
+      "home": false,
+      "id": 8480036,
+      "name": "Miro Heiskanen",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "DAL"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "12 shots in his last 3",
+      "goals": 0,
+      "home": false,
+      "id": 8477476,
+      "name": "Artturi Lehkonen",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "COL"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 2,
+      "home": false,
+      "id": 8482740,
+      "name": "Wyatt Johnston",
+      "opp": "MTL",
+      "result": "win",
+      "team": "DAL"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8482116,
+      "name": "Tim St\u00fctzle",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "OTT"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Talbot: 6 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "Owns Oettinger: 4 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8481618,
+      "name": "Alex Newhook",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "MTL"
+     },
+     {
+      "fact": "Owns Varlamov: 4 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8480208,
+      "name": "Drake Batherson",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "OTT"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8480039,
+      "name": "Martin Necas",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "COL"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 2,
+      "home": false,
+      "id": 8477492,
+      "name": "Nathan MacKinnon",
+      "opp": "ANA",
+      "result": "win",
+      "team": "COL"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "MTL"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": true,
+      "id": 8481559,
+      "name": "Jack Hughes",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "NJD"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Same name across the ice",
+      "goals": 0,
+      "home": true,
+      "id": 8485388,
+      "name": "Victor Eklund",
+      "opp": "OTT",
+      "result": "loss",
+      "team": "NYI"
+     },
+     {
+      "fact": "Old team: BOS",
+      "goals": 1,
+      "home": true,
+      "id": 8476462,
+      "name": "Dougie Hamilton",
+      "opp": "BOS",
+      "result": "win",
+      "team": "NJD"
+     },
+     {
+      "fact": "COL drafted him",
+      "goals": 0,
+      "home": true,
+      "id": 8481563,
+      "name": "Drew Helleson",
+      "opp": "COL",
+      "result": "loss",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 1,
+      "home": true,
+      "id": 8482737,
+      "name": "Zachary Bolduc",
+      "opp": "DAL",
+      "result": "win",
+      "team": "MTL"
+     },
+     {
+      "fact": "3-game point streak",
+      "goals": 0,
+      "home": true,
+      "id": 8476882,
+      "name": "Teuvo Teravainen",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "CHI"
+     },
+     {
+      "fact": "Goals in 4 straight",
+      "goals": 1,
+      "home": false,
+      "id": 8478402,
+      "name": "Connor McDavid",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 5,
+    "P": 0,
+    "W": 2,
+    "legs": [
+     {
+      "american": -110,
+      "fact": "Best short-price value: -110",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     },
+     {
+      "american": 110,
+      "fact": "Best short-price value: +110",
+      "goals": 2,
+      "home": false,
+      "id": 8477492,
+      "name": "Nathan MacKinnon",
+      "opp": "ANA",
+      "result": "win",
+      "team": "COL",
+      "units": 1.1
+     },
+     {
+      "american": 240,
+      "fact": "Best mid-price value: +240",
+      "goals": 0,
+      "home": false,
+      "id": 8479987,
+      "name": "Morgan Geekie",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "BOS",
+      "units": -1.0
+     },
+     {
+      "american": 250,
+      "fact": "Best mid-price value: +250",
+      "goals": 1,
+      "home": false,
+      "id": 8481604,
+      "name": "Pavel Dorofeyev",
+      "opp": "STL",
+      "result": "win",
+      "team": "NYR",
+      "units": 2.5
+     },
+     {
+      "american": 400,
+      "fact": "Best mid-price value: +400",
+      "goals": 0,
+      "home": true,
+      "id": 8477511,
+      "name": "Anthony Mantha",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "NJD",
+      "units": -1.0
+     },
+     {
+      "american": 700,
+      "fact": "Best longshot value: +700",
+      "goals": 0,
+      "home": false,
+      "id": 8480448,
+      "name": "Parker Kelly",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "COL",
+      "units": -1.0
+     },
+     {
+      "american": 800,
+      "fact": "Best longshot value: +800",
+      "goals": 0,
+      "home": true,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "COL",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -1.4
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": null,
+      "home": false,
+      "id": 8484136,
+      "name": "Max Sasson",
+      "opp": "STL",
+      "result": "void",
+      "team": "NYR",
+      "why": "Didn't dress"
+     }
+    ],
+    "result": "P"
+   }
+  }
  }
 }
