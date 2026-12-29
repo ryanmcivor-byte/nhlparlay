@@ -26703,5 +26703,368 @@
     "result": "P"
    }
   }
+ },
+ "2026-12-28": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Just scored on MIN",
+      "goals": 1,
+      "home": false,
+      "id": 8483890,
+      "name": "Braeden Bowman",
+      "opp": "MIN",
+      "result": "win",
+      "team": "VGK"
+     },
+     {
+      "fact": "3-game point streak",
+      "goals": 0,
+      "home": true,
+      "id": 8477495,
+      "name": "Seth Jones",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 0,
+      "home": true,
+      "id": 8478444,
+      "name": "Brock Boeser",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "VAN"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Playing with a heavy heart",
+      "goals": 1,
+      "home": true,
+      "id": 8475220,
+      "name": "Marcus Foligno",
+      "opp": "VGK",
+      "result": "win",
+      "team": "MIN"
+     },
+     {
+      "fact": "Goals in 5 straight",
+      "goals": 1,
+      "home": false,
+      "id": 8478402,
+      "name": "Connor McDavid",
+      "opp": "WSH",
+      "result": "win",
+      "team": "EDM"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8479337,
+      "name": "Alex DeBrincat",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "DET"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Hart: 7 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8481557,
+      "name": "Matt Boldy",
+      "opp": "VGK",
+      "result": "win",
+      "team": "MIN"
+     },
+     {
+      "fact": "Owns Schmid: 5 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8474564,
+      "name": "Steven Stamkos",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Owns Kochetkov: 5 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8478010,
+      "name": "Brayden Point",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8476460,
+      "name": "Mark Scheifele",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "EDM",
+      "result": "loss",
+      "team": "WSH"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": true,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "VGK",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": true,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "DET",
+      "result": "win",
+      "team": "BUF"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Revenge game vs SJS",
+      "goals": 0,
+      "home": true,
+      "id": 8479393,
+      "name": "Noah Gregor",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "WPG"
+     },
+     {
+      "fact": "Old team: LAK",
+      "goals": 0,
+      "home": true,
+      "id": 8474568,
+      "name": "Luke Schenn",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "VAN"
+     },
+     {
+      "fact": "Revenge game vs CAR",
+      "goals": 0,
+      "home": false,
+      "id": 8477404,
+      "name": "Jake Guentzel",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "TBL"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8477942,
+      "name": "Kevin Fiala",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "LAK"
+     },
+     {
+      "fact": "Hat trick last game",
+      "goals": 0,
+      "home": true,
+      "id": 8477949,
+      "name": "Alex Tuch",
+      "opp": "EDM",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8482093,
+      "name": "Seth Jarvis",
+      "opp": "TBL",
+      "result": "win",
+      "team": "CAR"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 5,
+    "P": 0,
+    "W": 2,
+    "legs": [
+     {
+      "american": 105,
+      "fact": "Best short-price value: +105",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     },
+     {
+      "american": 125,
+      "fact": "Best short-price value: +125",
+      "goals": 1,
+      "home": false,
+      "id": 8478402,
+      "name": "Connor McDavid",
+      "opp": "WSH",
+      "result": "win",
+      "team": "EDM",
+      "units": 1.25
+     },
+     {
+      "american": 300,
+      "fact": "Best mid-price value: +300",
+      "goals": 0,
+      "home": true,
+      "id": 8473419,
+      "name": "Brad Marchand",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 350,
+      "fact": "Best mid-price value: +350",
+      "goals": 0,
+      "home": true,
+      "id": 8476880,
+      "name": "Tom Wilson",
+      "opp": "EDM",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 370,
+      "fact": "Best mid-price value: +370",
+      "goals": 0,
+      "home": true,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "EDM",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 900,
+      "fact": "Best longshot value: +900",
+      "goals": 0,
+      "home": false,
+      "id": 8483512,
+      "name": "Matt Savoie",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     },
+     {
+      "american": 1300,
+      "fact": "Best longshot value: +1300",
+      "goals": 1,
+      "home": true,
+      "id": 8483478,
+      "name": "Rieger Lorenz",
+      "opp": "VGK",
+      "result": "win",
+      "team": "MIN",
+      "units": 13.0
+     }
+    ],
+    "result": "singles",
+    "units": 9.25
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 1,
+      "home": true,
+      "id": 8483499,
+      "name": "Liam Ohgren",
+      "opp": "LAK",
+      "result": "win",
+      "team": "VAN"
+     }
+    ],
+    "result": "W"
+   }
+  }
  }
 }
