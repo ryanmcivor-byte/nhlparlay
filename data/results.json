@@ -27066,5 +27066,378 @@
     "result": "W"
    }
   }
+ },
+ "2026-12-29": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Owns Dostal: 2 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8475166,
+      "name": "John Tavares",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "Owns Oettinger: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8478469,
+      "name": "Thomas Chabot",
+      "opp": "DAL",
+      "result": "loss",
+      "team": "OTT"
+     },
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 1,
+      "home": true,
+      "id": 8481604,
+      "name": "Pavel Dorofeyev",
+      "opp": "DET",
+      "result": "win",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Owns Stolarz: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8473986,
+      "name": "Alex Killorn",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Love life in the news",
+      "goals": 0,
+      "home": false,
+      "id": 8477505,
+      "name": "Alexander Wennberg",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "SJS"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8484142,
+      "name": "Denver Barkey",
+      "opp": "SEA",
+      "result": "loss",
+      "team": "PHI"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 1,
+      "home": true,
+      "id": 8477492,
+      "name": "Nathan MacKinnon",
+      "opp": "STL",
+      "result": "win",
+      "team": "COL"
+     }
+    ],
+    "result": "W"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Hill: 5 goals",
+      "goals": 2,
+      "home": true,
+      "id": 8477987,
+      "name": "Ryan Donato",
+      "opp": "VGK",
+      "result": "win",
+      "team": "CHI"
+     },
+     {
+      "fact": "Owns Hofer: 5 goals",
+      "goals": 1,
+      "home": true,
+      "id": 8480039,
+      "name": "Martin Necas",
+      "opp": "STL",
+      "result": "win",
+      "team": "COL"
+     },
+     {
+      "fact": "Owns Wolf: 5 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8475726,
+      "name": "Tyler Toffoli",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 7 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "Due: 4 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8475810,
+      "name": "Bryan Rust",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 1,
+      "home": true,
+      "id": 8481596,
+      "name": "Shane Pinto",
+      "opp": "DAL",
+      "result": "win",
+      "team": "OTT"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": true,
+      "id": 8477492,
+      "name": "Nathan MacKinnon",
+      "opp": "STL",
+      "result": "win",
+      "team": "COL"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 1,
+      "home": true,
+      "id": 8481540,
+      "name": "Cole Caufield",
+      "opp": "CBJ",
+      "result": "win",
+      "team": "MTL"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Revenge game vs TBL",
+      "goals": 1,
+      "home": false,
+      "id": 8474564,
+      "name": "Steven Stamkos",
+      "opp": "TBL",
+      "result": "win",
+      "team": "NSH"
+     },
+     {
+      "fact": "Birthday twin with Erik Gudbranson",
+      "goals": 0,
+      "home": true,
+      "id": 8480865,
+      "name": "Noah Dobson",
+      "opp": "CBJ",
+      "result": "loss",
+      "team": "MTL"
+     },
+     {
+      "fact": "Birthday twin with Simon Edvinsson",
+      "goals": 0,
+      "home": true,
+      "id": 8482157,
+      "name": "Will Cuylle",
+      "opp": "DET",
+      "result": "loss",
+      "team": "NYR"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 0,
+      "home": true,
+      "id": 8484153,
+      "name": "Leo Carlsson",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Goals in 4 straight",
+      "goals": 2,
+      "home": false,
+      "id": 8482740,
+      "name": "Wyatt Johnston",
+      "opp": "OTT",
+      "result": "win",
+      "team": "DAL"
+     },
+     {
+      "fact": "Two goals last game",
+      "goals": 0,
+      "home": false,
+      "id": 8482720,
+      "name": "Matthew Knies",
+      "opp": "MTL",
+      "result": "loss",
+      "team": "CBJ"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 3,
+    "P": 0,
+    "W": 4,
+    "legs": [
+     {
+      "american": 105,
+      "fact": "Best short-price value: +105",
+      "goals": 1,
+      "home": true,
+      "id": 8477492,
+      "name": "Nathan MacKinnon",
+      "opp": "STL",
+      "result": "win",
+      "team": "COL",
+      "units": 1.05
+     },
+     {
+      "american": 175,
+      "fact": "Best short-price value: +175",
+      "goals": 2,
+      "home": false,
+      "id": 8482740,
+      "name": "Wyatt Johnston",
+      "opp": "OTT",
+      "result": "win",
+      "team": "DAL",
+      "units": 1.75
+     },
+     {
+      "american": 215,
+      "fact": "Best mid-price value: +215",
+      "goals": 0,
+      "home": false,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "TOR",
+      "units": -1.0
+     },
+     {
+      "american": 225,
+      "fact": "Best mid-price value: +225",
+      "goals": 1,
+      "home": true,
+      "id": 8481604,
+      "name": "Pavel Dorofeyev",
+      "opp": "DET",
+      "result": "win",
+      "team": "NYR",
+      "units": 2.25
+     },
+     {
+      "american": 255,
+      "fact": "Best mid-price value: +255",
+      "goals": 2,
+      "home": false,
+      "id": 8482093,
+      "name": "Seth Jarvis",
+      "opp": "PIT",
+      "result": "win",
+      "team": "CAR",
+      "units": 2.55
+     },
+     {
+      "american": 550,
+      "fact": "Best longshot value: +550",
+      "goals": 0,
+      "home": false,
+      "id": 8477511,
+      "name": "Anthony Mantha",
+      "opp": "UTA",
+      "result": "loss",
+      "team": "NJD",
+      "units": -1.0
+     },
+     {
+      "american": 800,
+      "fact": "Best longshot value: +800",
+      "goals": 0,
+      "home": true,
+      "id": 8483833,
+      "name": "Atley Calvert",
+      "opp": "CAR",
+      "result": "loss",
+      "team": "PIT",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": 4.6
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": false,
+      "id": 8484801,
+      "name": "Macklin Celebrini",
+      "opp": "CGY",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
