@@ -27439,5 +27439,378 @@
     "result": "L"
    }
   }
+ },
+ "2026-12-30": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "Old team: BUF",
+      "goals": 0,
+      "home": true,
+      "id": 8475179,
+      "name": "Dmitry Kulikov",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Old team: LAK",
+      "goals": 0,
+      "home": false,
+      "id": 8479442,
+      "name": "Troy Stecher",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "Owns Thompson: 3 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8481601,
+      "name": "Simon Holmstrom",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "NYI"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "Playing with a heavy heart",
+      "goals": 0,
+      "home": false,
+      "id": 8486067,
+      "name": "Gavin McKenna",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8477409,
+      "name": "Carter Verhaeghe",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8485366,
+      "name": "Matthew Schaefer",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "NYI"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "EDM"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Bobrovsky: 7 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8478550,
+      "name": "Artemi Panarin",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "LAK"
+     },
+     {
+      "fact": "Owns Sorokin: 4 goals",
+      "goals": 0,
+      "home": false,
+      "id": 8476880,
+      "name": "Tom Wilson",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "WSH"
+     },
+     {
+      "fact": "Owns Luukkonen: 3 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8477935,
+      "name": "Sam Bennett",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "FLA"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 8 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8477939,
+      "name": "William Nylander",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8482259,
+      "name": "Bobby McMann",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Due: 5 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "WSH"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "EDM"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 1,
+      "home": false,
+      "id": 8477949,
+      "name": "Alex Tuch",
+      "opp": "NYI",
+      "result": "win",
+      "team": "WSH"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Birthday twin with Cameron Crotty",
+      "goals": 0,
+      "home": false,
+      "id": 8479372,
+      "name": "Josh Mahura",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "SEA"
+     },
+     {
+      "fact": "Revenge game vs BOS",
+      "goals": 1,
+      "home": false,
+      "id": 8479638,
+      "name": "Justin Brazeau",
+      "opp": "BOS",
+      "result": "win",
+      "team": "EDM"
+     },
+     {
+      "fact": "Old team: TOR",
+      "goals": 0,
+      "home": true,
+      "id": 8476879,
+      "name": "Cody Ceci",
+      "opp": "TOR",
+      "result": "loss",
+      "team": "LAK"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "5 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8482659,
+      "name": "Josh Doan",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "BUF"
+     },
+     {
+      "fact": "Goals in 2 straight",
+      "goals": 0,
+      "home": false,
+      "id": 8479520,
+      "name": "Brandon Duhaime",
+      "opp": "LAK",
+      "result": "loss",
+      "team": "TOR"
+     },
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8474586,
+      "name": "Jordan Eberle",
+      "opp": "VAN",
+      "result": "loss",
+      "team": "SEA"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 7,
+    "P": 0,
+    "W": 0,
+    "legs": [
+     {
+      "american": -110,
+      "fact": "Best short-price value: -110",
+      "goals": 0,
+      "home": false,
+      "id": 8477934,
+      "name": "Leon Draisaitl",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     },
+     {
+      "american": 130,
+      "fact": "Best short-price value: +130",
+      "goals": 0,
+      "home": false,
+      "id": 8479420,
+      "name": "Tage Thompson",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "BUF",
+      "units": -1.0
+     },
+     {
+      "american": 300,
+      "fact": "Best mid-price value: +300",
+      "goals": 0,
+      "home": true,
+      "id": 8473419,
+      "name": "Brad Marchand",
+      "opp": "BUF",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 400,
+      "fact": "Best mid-price value: +400",
+      "goals": 0,
+      "home": true,
+      "id": 8483441,
+      "name": "Quinn Finley",
+      "opp": "WSH",
+      "result": "loss",
+      "team": "NYI",
+      "units": -1.0
+     },
+     {
+      "american": 425,
+      "fact": "Best mid-price value: +425",
+      "goals": 0,
+      "home": false,
+      "id": 8471214,
+      "name": "Alex Ovechkin",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "WSH",
+      "units": -1.0
+     },
+     {
+      "american": 800,
+      "fact": "Best longshot value: +800",
+      "goals": 0,
+      "home": false,
+      "id": 8483512,
+      "name": "Matt Savoie",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     },
+     {
+      "american": 1300,
+      "fact": "Best longshot value: +1300",
+      "goals": 0,
+      "home": false,
+      "id": 8486161,
+      "name": "Owen Michaels",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "EDM",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -7.0
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": false,
+      "id": 8483491,
+      "name": "Ivan Miroshnichenko",
+      "opp": "NYI",
+      "result": "loss",
+      "team": "WSH"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
