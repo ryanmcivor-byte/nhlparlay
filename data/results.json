@@ -28185,5 +28185,368 @@
     "result": "L"
    }
   }
+ },
+ "2027-01-01": {
+  "rebuilt": false,
+  "vibes": {
+   "any": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8478401,
+      "name": "Pavel Zacha",
+      "opp": "CHI",
+      "result": "loss",
+      "team": "BOS"
+     },
+     {
+      "fact": "Just scored on FLA",
+      "goals": 0,
+      "home": true,
+      "id": 8480835,
+      "name": "Jack Drury",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Owns Woll: 2 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8475726,
+      "name": "Tyler Toffoli",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   },
+   "chaos": {
+    "legs": [
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8483487,
+      "name": "Rutger McGroarty",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Goals in 4 straight",
+      "goals": 0,
+      "home": true,
+      "id": 8484227,
+      "name": "Will Smith",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "SJS"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 1,
+      "home": true,
+      "id": 8484153,
+      "name": "Leo Carlsson",
+      "opp": "NJD",
+      "result": "win",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "chris": {
+    "legs": [
+     {
+      "fact": "Chris's cozy pick",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "MIN"
+     }
+    ],
+    "result": "L"
+   },
+   "dejavu": {
+    "legs": [
+     {
+      "fact": "Owns Schmid: 5 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8474564,
+      "name": "Steven Stamkos",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "Owns Nedeljkovic: 4 goals",
+      "goals": 1,
+      "home": false,
+      "id": 8480220,
+      "name": "Noah Cates",
+      "opp": "SJS",
+      "result": "win",
+      "team": "PHI"
+     },
+     {
+      "fact": "Owns Hellebuyck: 3 goals",
+      "goals": 0,
+      "home": true,
+      "id": 8473986,
+      "name": "Alex Killorn",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "ANA"
+     }
+    ],
+    "result": "L"
+   },
+   "due": {
+    "legs": [
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 0,
+      "home": true,
+      "id": 8475810,
+      "name": "Bryan Rust",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "PIT"
+     },
+     {
+      "fact": "Due: 6 games without a goal",
+      "goals": 0,
+      "home": false,
+      "id": 8477935,
+      "name": "Sam Bennett",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "FLA"
+     }
+    ],
+    "result": "L"
+   },
+   "favourites": {
+    "legs": [
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 Played last game",
+      "goals": 0,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "ANA"
+     },
+     {
+      "fact": "Statistical favourite \u00b7 In tonight's lineup",
+      "goals": 0,
+      "home": false,
+      "id": 8477933,
+      "name": "Sam Reinhart",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "FLA"
+     }
+    ],
+    "result": "L"
+   },
+   "grudge": {
+    "legs": [
+     {
+      "fact": "Old team: PIT",
+      "goals": 0,
+      "home": false,
+      "id": 8476874,
+      "name": "Olli Maatta",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "MIN"
+     },
+     {
+      "fact": "Birthday twin with Ryan O'Reilly",
+      "goals": 0,
+      "home": false,
+      "id": 8477932,
+      "name": "Aaron Ekblad",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "FLA"
+     },
+     {
+      "fact": "Birthday twin with JJ Peterka",
+      "goals": 0,
+      "home": true,
+      "id": 8483493,
+      "name": "Frank Nazar",
+      "opp": "BOS",
+      "result": "loss",
+      "team": "CHI"
+     }
+    ],
+    "result": "L"
+   },
+   "hot": {
+    "legs": [
+     {
+      "fact": "4 goals in his last 5",
+      "goals": 0,
+      "home": false,
+      "id": 8477989,
+      "name": "Christian Dvorak",
+      "opp": "SJS",
+      "result": "loss",
+      "team": "PHI"
+     },
+     {
+      "fact": "Just scored on FLA",
+      "goals": 0,
+      "home": true,
+      "id": 8474600,
+      "name": "Roman Josi",
+      "opp": "FLA",
+      "result": "loss",
+      "team": "NSH"
+     },
+     {
+      "fact": "3 goals in his last 5",
+      "goals": 0,
+      "home": true,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "PIT"
+     }
+    ],
+    "result": "L"
+   },
+   "scammer": {
+    "L": 7,
+    "P": 0,
+    "W": 0,
+    "legs": [
+     {
+      "american": 100,
+      "fact": "Best short-price value: +100",
+      "goals": 0,
+      "home": true,
+      "id": 8483445,
+      "name": "Cutter Gauthier",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     },
+     {
+      "american": 115,
+      "fact": "Best short-price value: +115",
+      "goals": 0,
+      "home": false,
+      "id": 8478864,
+      "name": "Kirill Kaprizov",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "MIN",
+      "units": -1.0
+     },
+     {
+      "american": 265,
+      "fact": "Best mid-price value: +265",
+      "goals": 0,
+      "home": true,
+      "id": 8471675,
+      "name": "Sidney Crosby",
+      "opp": "MIN",
+      "result": "loss",
+      "team": "PIT",
+      "units": -1.0
+     },
+     {
+      "american": 290,
+      "fact": "Best mid-price value: +290",
+      "goals": 0,
+      "home": false,
+      "id": 8473419,
+      "name": "Brad Marchand",
+      "opp": "NSH",
+      "result": "loss",
+      "team": "FLA",
+      "units": -1.0
+     },
+     {
+      "american": 380,
+      "fact": "Best mid-price value: +380",
+      "goals": 0,
+      "home": false,
+      "id": 8477511,
+      "name": "Anthony Mantha",
+      "opp": "ANA",
+      "result": "loss",
+      "team": "NJD",
+      "units": -1.0
+     },
+     {
+      "american": 700,
+      "fact": "Best longshot value: +700",
+      "goals": 0,
+      "home": true,
+      "id": 8484859,
+      "name": "Stian Solberg",
+      "opp": "NJD",
+      "result": "loss",
+      "team": "ANA",
+      "units": -1.0
+     },
+     {
+      "american": 850,
+      "fact": "Best longshot value: +850",
+      "goals": 0,
+      "home": false,
+      "id": 8483478,
+      "name": "Rieger Lorenz",
+      "opp": "PIT",
+      "result": "loss",
+      "team": "MIN",
+      "units": -1.0
+     }
+    ],
+    "result": "singles",
+    "units": -7.0
+   },
+   "theo": {
+    "legs": [
+     {
+      "fact": "Theo's gut feeling",
+      "goals": 0,
+      "home": true,
+      "id": 8478975,
+      "name": "Mason Marchment",
+      "opp": "PHI",
+      "result": "loss",
+      "team": "SJS"
+     }
+    ],
+    "result": "L"
+   }
+  }
  }
 }
